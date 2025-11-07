@@ -3,9 +3,27 @@
 const express = require('express');
 const { getPool } = require('../modules/db');
 const { createSuccess, createError } = require('../utils/response');
-const { authRequired } = require('../middleware/auth');
+const { authRequired, roleRequired } = require('../middleware/auth');
 
 const router = express.Router();
+
+// 生成随机序列号
+function generateSerialCode(length = 16) {
+  const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+  let result = '';
+  for (let i = 0; i < length; i++) {
+    result += chars.charAt(Math.floor(Math.random() * chars.length));
+  }
+  return result;
+}
+
+// 记录状态变更日志
+async function logStatusChange(pool, serialId, serialCode, oldStatus, newStatus, operator, ip, remark) {
+  await pool.execute(
+    'INSERT INTO serial_status_log (serial_id, serial_code, old_status, new_status, operator, ip, remark) VALUES (?, ?, ?, ?, ?, ?, ?)',
+    [serialId, serialCode, oldStatus, newStatus, operator, ip, remark]
+  );
+}
 
 // 公共查询：校验序列号真实性与信息
 router.get('/check', async (req, res) => {
@@ -188,22 +206,239 @@ router.delete('/:id', authRequired, async (req, res) => {
   }
 });
 
-// 受保护：激活
-router.post('/:id/activate', authRequired, async (req, res) => {
+// 受保护：创建批次
+router.post('/batch', authRequired, roleRequired(['super_admin', 'admin']), async (req, res) => {
+  const adminId = req.user.id;
+  const { batch_name, batch_code, rule, total_count, expire_time, max_activations, max_devices } = req.body || {};
+  
+  if (!batch_name || !batch_code || !total_count) {
+    return res.status(400).json(createError('BAD_REQUEST', '缺少必要参数'));
+  }
+  
+  try {
+    const pool = getPool();
+    const conn = await pool.getConnection();
+    
+    try {
+      await conn.beginTransaction();
+      
+      // 创建批次
+      const [batchResult] = await conn.execute(
+        'INSERT INTO serial_batch (batch_name, batch_code, rule, total_count, admin_id) VALUES (?, ?, ?, ?, ?)',
+        [batch_name, batch_code, JSON.stringify(rule), total_count, adminId]
+      );
+      
+      const batchId = batchResult.insertId;
+      const serialNumbers = [];
+      
+      // 批量生成序列号
+      for (let i = 0; i < total_count; i++) {
+        const serialCode = generateSerialCode();
+        serialNumbers.push([
+          serialCode,
+          batchId,
+          adminId,
+          expire_time,
+          max_activations || 1,
+          max_devices || 1
+        ]);
+      }
+      
+      // 插入序列号
+      await conn.execute(
+        'INSERT INTO serial_number (serial_code, batch_id, admin_id, expire_time, max_activations, max_devices) VALUES ?',
+        [serialNumbers]
+      );
+      
+      await conn.commit();
+      conn.release();
+      
+      return res.status(201).json(createSuccess({ batch_id: batchId, generated_count: total_count }));
+    } catch (e) {
+      await conn.rollback();
+      conn.release();
+      if (e && e.code === 'ER_DUP_ENTRY') {
+        return res.status(409).json(createError('DUPLICATE', '批次编码重复'));
+      }
+      throw e;
+    }
+  } catch (err) {
+    return res.status(500).json(createError('SERVER_ERROR', err.message));
+  }
+});
+
+// 受保护：获取批次列表
+router.get('/batch', authRequired, async (req, res) => {
+  const page = Math.max(parseInt(req.query.page || '1', 10), 1);
+  const pageSize = Math.min(Math.max(parseInt(req.query.pageSize || '10', 10), 1), 100);
+  const offset = (page - 1) * pageSize;
+  
+  try {
+    const pool = getPool();
+    const [[countRow]] = await pool.query('SELECT COUNT(1) as cnt FROM serial_batch');
+    const total = countRow.cnt;
+    
+    const [list] = await pool.query(
+      'SELECT id, batch_name, batch_code, rule, total_count, used_count, status, create_time, update_time FROM serial_batch ORDER BY id DESC LIMIT ? OFFSET ?',
+      [pageSize, offset]
+    );
+    
+    return res.json(createSuccess(list, { page, pageSize, total }));
+  } catch (err) {
+    return res.status(500).json(createError('SERVER_ERROR', err.message));
+  }
+});
+
+// 受保护：更新序列号状态
+router.put('/:id/status', authRequired, roleRequired(['super_admin', 'admin']), async (req, res) => {
   const id = parseInt(req.params.id, 10);
+  const { status, remark } = req.body || {};
+  const operator = req.user.username;
+  const ip = req.ip;
+  
+  if (!Number.isInteger(id) || status === undefined) {
+    return res.status(400).json(createError('BAD_REQUEST', '参数无效'));
+  }
+  
+  try {
+    const pool = getPool();
+    const conn = await pool.getConnection();
+    
+    try {
+      await conn.beginTransaction();
+      
+      // 获取当前状态
+      const [currentRows] = await conn.execute(
+        'SELECT serial_code, status FROM serial_number WHERE id = ?',
+        [id]
+      );
+      
+      if (!currentRows.length) {
+        await conn.rollback();
+        conn.release();
+        return res.status(404).json(createError('NOT_FOUND', '记录不存在'));
+      }
+      
+      const current = currentRows[0];
+      const oldStatus = current.status;
+      
+      // 更新状态
+      await conn.execute(
+        'UPDATE serial_number SET status = ? WHERE id = ?',
+        [status, id]
+      );
+      
+      // 记录状态变更日志
+      await logStatusChange(conn, id, current.serial_code, oldStatus, status, operator, ip, remark);
+      
+      await conn.commit();
+      conn.release();
+      
+      return res.json(createSuccess({ updated: true }));
+    } catch (e) {
+      await conn.rollback();
+      conn.release();
+      throw e;
+    }
+  } catch (err) {
+    return res.status(500).json(createError('SERVER_ERROR', err.message));
+  }
+});
+
+// 受保护：获取状态变更日志
+router.get('/:id/logs', authRequired, async (req, res) => {
+  const id = parseInt(req.params.id, 10);
+  
   if (!Number.isInteger(id)) {
     return res.status(400).json(createError('BAD_REQUEST', 'id 无效'));
   }
+  
   try {
     const pool = getPool();
-    const [ret] = await pool.execute(
-      'UPDATE serial_number SET status = 2, activation_time = NOW() WHERE id = ? AND status <> 0',
+    const [logs] = await pool.query(
+      'SELECT old_status, new_status, operator, ip, remark, create_time FROM serial_status_log WHERE serial_id = ? ORDER BY create_time DESC',
       [id]
     );
-    if (ret.affectedRows === 0) {
-      return res.status(400).json(createError('ACTIVATE_FAILED', '记录不存在或状态无效'));
+    
+    return res.json(createSuccess(logs));
+  } catch (err) {
+    return res.status(500).json(createError('SERVER_ERROR', err.message));
+  }
+});
+
+// 受保护：激活
+router.post('/:id/activate', authRequired, async (req, res) => {
+  const id = parseInt(req.params.id, 10);
+  const { device_info } = req.body || {};
+  const ip = req.ip;
+  
+  if (!Number.isInteger(id)) {
+    return res.status(400).json(createError('BAD_REQUEST', 'id 无效'));
+  }
+  
+  try {
+    const pool = getPool();
+    const conn = await pool.getConnection();
+    
+    try {
+      await conn.beginTransaction();
+      
+      // 检查序列号状态
+      const [serialRows] = await conn.execute(
+        'SELECT serial_code, status, max_activations, activation_count, max_devices, bound_devices FROM serial_number WHERE id = ? AND status <> 0 AND status <> 4',
+        [id]
+      );
+      
+      if (!serialRows.length) {
+        await conn.rollback();
+        conn.release();
+        return res.status(400).json(createError('ACTIVATE_FAILED', '记录不存在或状态无效'));
+      }
+      
+      const serial = serialRows[0];
+      
+      // 检查激活次数限制
+      if (serial.activation_count >= serial.max_activations) {
+        await conn.rollback();
+        conn.release();
+        return res.status(400).json(createError('ACTIVATE_FAILED', '已达到最大激活次数'));
+      }
+      
+      // 检查设备数量限制
+      const boundDevices = serial.bound_devices ? JSON.parse(serial.bound_devices) : [];
+      if (boundDevices.length >= serial.max_devices) {
+        await conn.rollback();
+        conn.release();
+        return res.status(400).json(createError('ACTIVATE_FAILED', '已达到最大绑定设备数量'));
+      }
+      
+      // 更新激活信息
+      const newActivationCount = serial.activation_count + 1;
+      const newBoundDevices = [...boundDevices, device_info];
+      
+      await conn.execute(
+        'UPDATE serial_number SET status = 2, activation_time = NOW(), activation_count = ?, bound_devices = ? WHERE id = ?',
+        [newActivationCount, JSON.stringify(newBoundDevices), id]
+      );
+      
+      // 记录激活日志
+      await conn.execute(
+        'INSERT INTO activation_log (serial_id, serial_code, device_info, ip, status, message) VALUES (?, ?, ?, ?, ?, ?)',
+        [id, serial.serial_code, JSON.stringify(device_info), ip, 1, '激活成功']
+      );
+      
+      // 记录状态变更日志
+      await logStatusChange(conn, id, serial.serial_code, serial.status, 2, 'system', ip, '激活成功');
+      
+      await conn.commit();
+      conn.release();
+      
+      return res.json(createSuccess({ activated: true }));
+    } catch (e) {
+      await conn.rollback();
+      conn.release();
+      throw e;
     }
-    return res.json(createSuccess({ activated: true }));
   } catch (err) {
     return res.status(500).json(createError('SERVER_ERROR', err.message));
   }
