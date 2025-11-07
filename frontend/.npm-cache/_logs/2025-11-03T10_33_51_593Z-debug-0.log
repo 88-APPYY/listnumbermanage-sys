@@ -1,0 +1,1143 @@
+0 verbose cli D:\nodejs\node.exe D:\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.6.1
+2 info using node@v24.10.0
+3 silly config load:file:D:\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\wuhu\yahuhu\frontend\.npmrc
+5 silly config load:file:C:\Users\ZhuanZ1\.npmrc
+6 silly config load:file:C:\Users\ZhuanZ1\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".\\.npm-cache"
+9 verbose logfile logs-max:10 dir:D:\wuhu\yahuhu\frontend\.npm-cache\_logs\2025-11-03T10_33_51_593Z-
+10 verbose logfile D:\wuhu\yahuhu\frontend\.npm-cache\_logs\2025-11-03T10_33_51_593Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest axios@^1.7.7
+15 silly packumentCache full:https://registry.npmmirror.com/axios cache-miss
+16 http fetch GET 200 https://registry.npmmirror.com/npm 211ms
+17 http fetch GET 200 https://registry.npmmirror.com/axios 208ms (cache miss)
+18 silly packumentCache full:https://registry.npmmirror.com/axios set size:115190 disposed:false
+19 silly fetch manifest pinia@^2.2.6
+20 silly packumentCache full:https://registry.npmmirror.com/pinia cache-miss
+21 http fetch GET 200 https://registry.npmmirror.com/pinia 79ms (cache miss)
+22 silly packumentCache full:https://registry.npmmirror.com/pinia set size:75269 disposed:false
+23 silly fetch manifest typescript@>=4.4.4
+24 silly packumentCache full:https://registry.npmmirror.com/typescript cache-miss
+25 http fetch GET 200 https://registry.npmmirror.com/typescript 263ms (cache miss)
+26 silly packumentCache full:https://registry.npmmirror.com/typescript set size:1624358 disposed:false
+27 silly fetch manifest vue@^3.5.11
+28 silly packumentCache full:https://registry.npmmirror.com/vue cache-miss
+29 http fetch GET 200 https://registry.npmmirror.com/vue 97ms (cache miss)
+30 silly packumentCache full:https://registry.npmmirror.com/vue set size:360413 disposed:false
+31 silly fetch manifest vue-router@^4.4.5
+32 silly packumentCache full:https://registry.npmmirror.com/vue-router cache-miss
+33 http fetch GET 200 https://registry.npmmirror.com/vue-router 82ms (cache miss)
+34 silly packumentCache full:https://registry.npmmirror.com/vue-router set size:120094 disposed:false
+35 silly fetch manifest typescript@*
+36 silly packumentCache full:https://registry.npmmirror.com/typescript cache-miss
+37 http cache https://registry.npmmirror.com/typescript 48ms (cache hit)
+38 silly packumentCache full:https://registry.npmmirror.com/typescript set size:14084737 disposed:false
+39 silly fetch manifest @vitejs/plugin-vue@^5.1.4
+40 silly packumentCache full:https://registry.npmmirror.com/@vitejs%2fplugin-vue cache-miss
+41 http fetch GET 200 https://registry.npmmirror.com/@vitejs%2fplugin-vue 73ms (cache miss)
+42 silly packumentCache full:https://registry.npmmirror.com/@vitejs%2fplugin-vue set size:76004 disposed:false
+43 silly fetch manifest vite@^5.4.10
+44 silly packumentCache full:https://registry.npmmirror.com/vite cache-miss
+45 http fetch GET 200 https://registry.npmmirror.com/vite 573ms (cache miss)
+46 silly packumentCache full:https://registry.npmmirror.com/vite set size:6207010 disposed:false
+47 silly fetch manifest @types/node@^18.0.0 || >=20.0.0
+48 silly packumentCache full:https://registry.npmmirror.com/@types%2fnode cache-miss
+49 http fetch GET 200 https://registry.npmmirror.com/@types%2fnode 266ms (cache miss)
+50 silly packumentCache full:https://registry.npmmirror.com/@types%2fnode set size:1112672 disposed:false
+51 silly fetch manifest less@*
+52 silly packumentCache full:https://registry.npmmirror.com/less cache-miss
+53 http fetch GET 200 https://registry.npmmirror.com/less 148ms (cache miss)
+54 silly packumentCache full:https://registry.npmmirror.com/less set size:46465 disposed:false
+55 silly fetch manifest lightningcss@^1.21.0
+56 silly packumentCache full:https://registry.npmmirror.com/lightningcss cache-miss
+57 http fetch GET 200 https://registry.npmmirror.com/lightningcss 72ms (cache miss)
+58 silly packumentCache full:https://registry.npmmirror.com/lightningcss set size:30737 disposed:false
+59 silly fetch manifest sass@*
+60 silly packumentCache full:https://registry.npmmirror.com/sass cache-miss
+61 http fetch GET 200 https://registry.npmmirror.com/sass 90ms (cache miss)
+62 silly packumentCache full:https://registry.npmmirror.com/sass set size:120583 disposed:false
+63 silly fetch manifest sass-embedded@*
+64 silly packumentCache full:https://registry.npmmirror.com/sass-embedded cache-miss
+65 http fetch GET 200 https://registry.npmmirror.com/sass-embedded 109ms (cache miss)
+66 silly packumentCache full:https://registry.npmmirror.com/sass-embedded set size:70660 disposed:false
+67 silly fetch manifest stylus@*
+68 silly packumentCache full:https://registry.npmmirror.com/stylus cache-miss
+69 http fetch GET 200 https://registry.npmmirror.com/stylus 148ms (cache miss)
+70 silly packumentCache full:https://registry.npmmirror.com/stylus set size:65235 disposed:false
+71 silly fetch manifest sugarss@*
+72 silly packumentCache full:https://registry.npmmirror.com/sugarss cache-miss
+73 http fetch GET 200 https://registry.npmmirror.com/sugarss 72ms (cache miss)
+74 silly packumentCache full:https://registry.npmmirror.com/sugarss set size:8151 disposed:false
+75 silly fetch manifest postcss@^8.3.3
+76 silly packumentCache full:https://registry.npmmirror.com/postcss cache-miss
+77 http fetch GET 200 https://registry.npmmirror.com/postcss 78ms (cache miss)
+78 silly packumentCache full:https://registry.npmmirror.com/postcss set size:94293 disposed:false
+79 silly fetch manifest terser@^5.4.0
+80 silly packumentCache full:https://registry.npmmirror.com/terser cache-miss
+81 http fetch GET 200 https://registry.npmmirror.com/terser 239ms (cache miss)
+82 silly packumentCache full:https://registry.npmmirror.com/terser set size:108563 disposed:false
+83 silly placeDep ROOT @vitejs/plugin-vue@5.2.4 OK for: serial-manage-frontend@1.0.0 want: ^5.1.4
+84 silly placeDep ROOT vite@5.4.21 OK for: @vitejs/plugin-vue@5.2.4 want: ^5.0.0 || ^6.0.0
+85 silly placeDep ROOT vue@3.5.22 OK for: @vitejs/plugin-vue@5.2.4 want: ^3.2.25
+86 silly placeDep ROOT axios@1.13.1 OK for: serial-manage-frontend@1.0.0 want: ^1.7.7
+87 silly placeDep ROOT pinia@2.3.1 OK for: serial-manage-frontend@1.0.0 want: ^2.2.6
+88 silly placeDep ROOT vue-router@4.6.3 OK for: serial-manage-frontend@1.0.0 want: ^4.4.5
+89 silly fetch manifest @vue/shared@3.5.22
+90 silly packumentCache full:https://registry.npmmirror.com/@vue%2fshared cache-miss
+91 silly fetch manifest @vue/compiler-dom@3.5.22
+92 silly packumentCache full:https://registry.npmmirror.com/@vue%2fcompiler-dom cache-miss
+93 silly fetch manifest @vue/runtime-dom@3.5.22
+94 silly packumentCache full:https://registry.npmmirror.com/@vue%2fruntime-dom cache-miss
+95 silly fetch manifest @vue/compiler-sfc@3.5.22
+96 silly packumentCache full:https://registry.npmmirror.com/@vue%2fcompiler-sfc cache-miss
+97 silly fetch manifest @vue/server-renderer@3.5.22
+98 silly packumentCache full:https://registry.npmmirror.com/@vue%2fserver-renderer cache-miss
+99 silly fetch manifest esbuild@^0.21.3
+100 silly packumentCache full:https://registry.npmmirror.com/esbuild cache-miss
+101 silly fetch manifest postcss@^8.4.43
+102 silly packumentCache full:https://registry.npmmirror.com/postcss cache-hit
+103 silly fetch manifest rollup@^4.20.0
+104 silly packumentCache full:https://registry.npmmirror.com/rollup cache-miss
+105 silly fetch manifest fsevents@~2.3.3
+106 silly packumentCache full:https://registry.npmmirror.com/fsevents cache-miss
+107 silly fetch manifest follow-redirects@^1.15.6
+108 silly packumentCache full:https://registry.npmmirror.com/follow-redirects cache-miss
+109 silly fetch manifest form-data@^4.0.4
+110 silly packumentCache full:https://registry.npmmirror.com/form-data cache-miss
+111 silly fetch manifest proxy-from-env@^1.1.0
+112 silly packumentCache full:https://registry.npmmirror.com/proxy-from-env cache-miss
+113 silly fetch manifest @vue/devtools-api@^6.6.3
+114 silly packumentCache full:https://registry.npmmirror.com/@vue%2fdevtools-api cache-miss
+115 silly fetch manifest vue-demi@^0.14.10
+116 silly packumentCache full:https://registry.npmmirror.com/vue-demi cache-miss
+117 silly fetch manifest @vue/devtools-api@^6.6.4
+118 silly packumentCache full:https://registry.npmmirror.com/@vue%2fdevtools-api cache-miss
+119 http fetch GET 200 https://registry.npmmirror.com/@vue%2fcompiler-dom 124ms (cache miss)
+120 silly packumentCache full:https://registry.npmmirror.com/@vue%2fcompiler-dom set size:106577 disposed:false
+121 http fetch GET 200 https://registry.npmmirror.com/@vue%2fshared 134ms (cache miss)
+122 silly packumentCache full:https://registry.npmmirror.com/@vue%2fshared set size:99993 disposed:false
+123 http fetch GET 200 https://registry.npmmirror.com/fsevents 230ms (cache miss)
+124 silly packumentCache full:https://registry.npmmirror.com/fsevents set size:16346 disposed:false
+125 http fetch GET 200 https://registry.npmmirror.com/follow-redirects 235ms (cache miss)
+126 silly packumentCache full:https://registry.npmmirror.com/follow-redirects set size:29692 disposed:false
+127 http fetch GET 200 https://registry.npmmirror.com/@vue%2fdevtools-api 240ms (cache miss)
+128 silly packumentCache full:https://registry.npmmirror.com/@vue%2fdevtools-api set size:66366 disposed:false
+129 http fetch GET 200 https://registry.npmmirror.com/@vue%2fdevtools-api 246ms (cache miss)
+130 silly packumentCache full:https://registry.npmmirror.com/@vue%2fdevtools-api set size:66366 disposed:false
+131 silly packumentCache full:https://registry.npmmirror.com/@vue%2fdevtools-api dispose
+132 http fetch GET 200 https://registry.npmmirror.com/vue-demi 249ms (cache miss)
+133 silly packumentCache full:https://registry.npmmirror.com/vue-demi set size:41379 disposed:false
+134 http fetch GET 200 https://registry.npmmirror.com/@vue%2fserver-renderer 259ms (cache miss)
+135 silly packumentCache full:https://registry.npmmirror.com/@vue%2fserver-renderer set size:106950 disposed:false
+136 http fetch GET 200 https://registry.npmmirror.com/proxy-from-env 290ms (cache miss)
+137 silly packumentCache full:https://registry.npmmirror.com/proxy-from-env set size:4747 disposed:false
+138 http fetch GET 200 https://registry.npmmirror.com/@vue%2fcompiler-sfc 308ms (cache miss)
+139 silly packumentCache full:https://registry.npmmirror.com/@vue%2fcompiler-sfc set size:152783 disposed:false
+140 http fetch GET 200 https://registry.npmmirror.com/form-data 319ms (cache miss)
+141 silly packumentCache full:https://registry.npmmirror.com/form-data set size:24656 disposed:false
+142 http fetch GET 200 https://registry.npmmirror.com/@vue%2fruntime-dom 342ms (cache miss)
+143 silly packumentCache full:https://registry.npmmirror.com/@vue%2fruntime-dom set size:106566 disposed:false
+144 http fetch GET 200 https://registry.npmmirror.com/esbuild 360ms (cache miss)
+145 silly packumentCache full:https://registry.npmmirror.com/esbuild set size:206816 disposed:false
+146 http fetch GET 200 https://registry.npmmirror.com/rollup 408ms (cache miss)
+147 silly packumentCache full:https://registry.npmmirror.com/rollup set size:647842 disposed:false
+148 silly placeDep ROOT follow-redirects@1.15.11 OK for: axios@1.13.1 want: ^1.15.6
+149 silly placeDep ROOT form-data@4.0.4 OK for: axios@1.13.1 want: ^4.0.4
+150 silly placeDep ROOT proxy-from-env@1.1.0 OK for: axios@1.13.1 want: ^1.1.0
+151 silly fetch manifest asynckit@^0.4.0
+152 silly packumentCache full:https://registry.npmmirror.com/asynckit cache-miss
+153 silly fetch manifest combined-stream@^1.0.8
+154 silly packumentCache full:https://registry.npmmirror.com/combined-stream cache-miss
+155 silly fetch manifest es-set-tostringtag@^2.1.0
+156 silly packumentCache full:https://registry.npmmirror.com/es-set-tostringtag cache-miss
+157 silly fetch manifest hasown@^2.0.2
+158 silly packumentCache full:https://registry.npmmirror.com/hasown cache-miss
+159 silly fetch manifest mime-types@^2.1.12
+160 silly packumentCache full:https://registry.npmmirror.com/mime-types cache-miss
+161 http fetch GET 200 https://registry.npmmirror.com/asynckit 75ms (cache miss)
+162 silly packumentCache full:https://registry.npmmirror.com/asynckit set size:4567 disposed:false
+163 http fetch GET 200 https://registry.npmmirror.com/combined-stream 78ms (cache miss)
+164 silly packumentCache full:https://registry.npmmirror.com/combined-stream set size:7154 disposed:false
+165 http fetch GET 200 https://registry.npmmirror.com/hasown 78ms (cache miss)
+166 silly packumentCache full:https://registry.npmmirror.com/hasown set size:3832 disposed:false
+167 http fetch GET 200 https://registry.npmmirror.com/es-set-tostringtag 82ms (cache miss)
+168 silly packumentCache full:https://registry.npmmirror.com/es-set-tostringtag set size:6558 disposed:false
+169 http fetch GET 200 https://registry.npmmirror.com/mime-types 108ms (cache miss)
+170 silly packumentCache full:https://registry.npmmirror.com/mime-types set size:20910 disposed:false
+171 silly placeDep ROOT asynckit@0.4.0 OK for: form-data@4.0.4 want: ^0.4.0
+172 silly placeDep ROOT combined-stream@1.0.8 OK for: form-data@4.0.4 want: ^1.0.8
+173 silly placeDep ROOT es-set-tostringtag@2.1.0 OK for: form-data@4.0.4 want: ^2.1.0
+174 silly placeDep ROOT hasown@2.0.2 OK for: form-data@4.0.4 want: ^2.0.2
+175 silly placeDep ROOT mime-types@2.1.35 OK for: form-data@4.0.4 want: ^2.1.12
+176 silly fetch manifest delayed-stream@~1.0.0
+177 silly packumentCache full:https://registry.npmmirror.com/delayed-stream cache-miss
+178 silly fetch manifest es-errors@^1.3.0
+179 silly packumentCache full:https://registry.npmmirror.com/es-errors cache-miss
+180 silly fetch manifest get-intrinsic@^1.2.6
+181 silly packumentCache full:https://registry.npmmirror.com/get-intrinsic cache-miss
+182 silly fetch manifest has-tostringtag@^1.0.2
+183 silly packumentCache full:https://registry.npmmirror.com/has-tostringtag cache-miss
+184 silly fetch manifest function-bind@^1.1.2
+185 silly packumentCache full:https://registry.npmmirror.com/function-bind cache-miss
+186 silly fetch manifest mime-db@1.52.0
+187 silly packumentCache full:https://registry.npmmirror.com/mime-db cache-miss
+188 http fetch GET 200 https://registry.npmmirror.com/get-intrinsic 81ms (cache miss)
+189 silly packumentCache full:https://registry.npmmirror.com/get-intrinsic set size:11575 disposed:false
+190 http fetch GET 200 https://registry.npmmirror.com/has-tostringtag 85ms (cache miss)
+191 silly packumentCache full:https://registry.npmmirror.com/has-tostringtag set size:3448 disposed:false
+192 http fetch GET 200 https://registry.npmmirror.com/es-errors 89ms (cache miss)
+193 silly packumentCache full:https://registry.npmmirror.com/es-errors set size:4030 disposed:false
+194 http fetch GET 200 https://registry.npmmirror.com/function-bind 90ms (cache miss)
+195 silly packumentCache full:https://registry.npmmirror.com/function-bind set size:4376 disposed:false
+196 http fetch GET 200 https://registry.npmmirror.com/delayed-stream 95ms (cache miss)
+197 silly packumentCache full:https://registry.npmmirror.com/delayed-stream set size:4333 disposed:false
+198 http fetch GET 200 https://registry.npmmirror.com/mime-db 135ms (cache miss)
+199 silly packumentCache full:https://registry.npmmirror.com/mime-db set size:24206 disposed:false
+200 silly placeDep ROOT delayed-stream@1.0.0 OK for: combined-stream@1.0.8 want: ~1.0.0
+201 silly placeDep ROOT es-errors@1.3.0 OK for: es-set-tostringtag@2.1.0 want: ^1.3.0
+202 silly placeDep ROOT get-intrinsic@1.3.0 OK for: es-set-tostringtag@2.1.0 want: ^1.2.6
+203 silly placeDep ROOT has-tostringtag@1.0.2 OK for: es-set-tostringtag@2.1.0 want: ^1.0.2
+204 silly fetch manifest call-bind-apply-helpers@^1.0.2
+205 silly packumentCache full:https://registry.npmmirror.com/call-bind-apply-helpers cache-miss
+206 silly fetch manifest es-define-property@^1.0.1
+207 silly packumentCache full:https://registry.npmmirror.com/es-define-property cache-miss
+208 silly fetch manifest es-object-atoms@^1.1.1
+209 silly packumentCache full:https://registry.npmmirror.com/es-object-atoms cache-miss
+210 silly fetch manifest get-proto@^1.0.1
+211 silly packumentCache full:https://registry.npmmirror.com/get-proto cache-miss
+212 silly fetch manifest gopd@^1.2.0
+213 silly packumentCache full:https://registry.npmmirror.com/gopd cache-miss
+214 silly fetch manifest has-symbols@^1.1.0
+215 silly packumentCache full:https://registry.npmmirror.com/has-symbols cache-miss
+216 silly fetch manifest math-intrinsics@^1.1.0
+217 silly packumentCache full:https://registry.npmmirror.com/math-intrinsics cache-miss
+218 silly fetch manifest has-symbols@^1.0.3
+219 silly packumentCache full:https://registry.npmmirror.com/has-symbols cache-miss
+220 http fetch GET 200 https://registry.npmmirror.com/es-define-property 90ms (cache miss)
+221 silly packumentCache full:https://registry.npmmirror.com/es-define-property set size:2896 disposed:false
+222 http fetch GET 200 https://registry.npmmirror.com/get-proto 91ms (cache miss)
+223 silly packumentCache full:https://registry.npmmirror.com/get-proto set size:2799 disposed:false
+224 http fetch GET 200 https://registry.npmmirror.com/es-object-atoms 93ms (cache miss)
+225 silly packumentCache full:https://registry.npmmirror.com/es-object-atoms set size:3862 disposed:false
+226 http fetch GET 200 https://registry.npmmirror.com/math-intrinsics 92ms (cache miss)
+227 silly packumentCache full:https://registry.npmmirror.com/math-intrinsics set size:3012 disposed:false
+228 http fetch GET 200 https://registry.npmmirror.com/gopd 95ms (cache miss)
+229 silly packumentCache full:https://registry.npmmirror.com/gopd set size:3962 disposed:false
+230 http fetch GET 200 https://registry.npmmirror.com/call-bind-apply-helpers 98ms (cache miss)
+231 silly packumentCache full:https://registry.npmmirror.com/call-bind-apply-helpers set size:3532 disposed:false
+232 http fetch GET 200 https://registry.npmmirror.com/has-symbols 141ms (cache miss)
+233 silly packumentCache full:https://registry.npmmirror.com/has-symbols set size:5325 disposed:false
+234 http fetch GET 200 https://registry.npmmirror.com/has-symbols 144ms (cache miss)
+235 silly packumentCache full:https://registry.npmmirror.com/has-symbols set size:5325 disposed:false
+236 silly packumentCache full:https://registry.npmmirror.com/has-symbols dispose
+237 silly placeDep ROOT call-bind-apply-helpers@1.0.2 OK for: get-intrinsic@1.3.0 want: ^1.0.2
+238 silly placeDep ROOT es-define-property@1.0.1 OK for: get-intrinsic@1.3.0 want: ^1.0.1
+239 silly placeDep ROOT es-object-atoms@1.1.1 OK for: get-intrinsic@1.3.0 want: ^1.1.1
+240 silly placeDep ROOT function-bind@1.1.2 OK for: get-intrinsic@1.3.0 want: ^1.1.2
+241 silly placeDep ROOT get-proto@1.0.1 OK for: get-intrinsic@1.3.0 want: ^1.0.1
+242 silly placeDep ROOT gopd@1.2.0 OK for: get-intrinsic@1.3.0 want: ^1.2.0
+243 silly placeDep ROOT has-symbols@1.1.0 OK for: get-intrinsic@1.3.0 want: ^1.1.0
+244 silly placeDep ROOT math-intrinsics@1.1.0 OK for: get-intrinsic@1.3.0 want: ^1.1.0
+245 silly fetch manifest dunder-proto@^1.0.1
+246 silly packumentCache full:https://registry.npmmirror.com/dunder-proto cache-miss
+247 http fetch GET 200 https://registry.npmmirror.com/dunder-proto 66ms (cache miss)
+248 silly packumentCache full:https://registry.npmmirror.com/dunder-proto set size:2798 disposed:false
+249 silly placeDep ROOT dunder-proto@1.0.1 OK for: get-proto@1.0.1 want: ^1.0.1
+250 silly placeDep ROOT mime-db@1.52.0 OK for: mime-types@2.1.35 want: 1.52.0
+251 silly fetch manifest @vue/composition-api@^1.0.0-rc.1
+252 silly packumentCache full:https://registry.npmmirror.com/@vue%2fcomposition-api cache-miss
+253 http fetch GET 200 https://registry.npmmirror.com/@vue%2fcomposition-api 76ms (cache miss)
+254 silly packumentCache full:https://registry.npmmirror.com/@vue%2fcomposition-api set size:60414 disposed:false
+255 silly fetch manifest vue@^2.7.0 || ^3.5.11
+256 silly packumentCache full:https://registry.npmmirror.com/vue cache-hit
+257 silly fetch manifest vue@>= 2.5 < 2.7
+258 silly packumentCache full:https://registry.npmmirror.com/vue cache-hit
+259 silly placeDep ROOT @vue/devtools-api@6.6.4 OK for: pinia@2.3.1 want: ^6.6.3
+260 silly placeDep ROOT vue-demi@0.14.10 OK for: pinia@2.3.1 want: ^0.14.10
+261 silly placeDep ROOT esbuild@0.21.5 OK for: vite@5.4.21 want: ^0.21.3
+262 silly placeDep ROOT fsevents@2.3.3 OK for: vite@5.4.21 want: ~2.3.3
+263 silly placeDep ROOT postcss@8.5.6 OK for: vite@5.4.21 want: ^8.4.43
+264 silly placeDep ROOT rollup@4.52.5 OK for: vite@5.4.21 want: ^4.20.0
+265 silly fetch manifest @esbuild/aix-ppc64@0.21.5
+266 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2faix-ppc64 cache-miss
+267 silly fetch manifest @esbuild/android-arm@0.21.5
+268 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-arm cache-miss
+269 silly fetch manifest @esbuild/android-arm64@0.21.5
+270 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-arm64 cache-miss
+271 silly fetch manifest @esbuild/android-x64@0.21.5
+272 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-x64 cache-miss
+273 silly fetch manifest @esbuild/darwin-arm64@0.21.5
+274 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fdarwin-arm64 cache-miss
+275 silly fetch manifest @esbuild/darwin-x64@0.21.5
+276 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fdarwin-x64 cache-miss
+277 silly fetch manifest @esbuild/freebsd-arm64@0.21.5
+278 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2ffreebsd-arm64 cache-miss
+279 silly fetch manifest @esbuild/freebsd-x64@0.21.5
+280 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2ffreebsd-x64 cache-miss
+281 silly fetch manifest @esbuild/linux-arm@0.21.5
+282 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-arm cache-miss
+283 silly fetch manifest @esbuild/linux-arm64@0.21.5
+284 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-arm64 cache-miss
+285 silly fetch manifest @esbuild/linux-ia32@0.21.5
+286 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-ia32 cache-miss
+287 silly fetch manifest @esbuild/linux-loong64@0.21.5
+288 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-loong64 cache-miss
+289 silly fetch manifest @esbuild/linux-mips64el@0.21.5
+290 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-mips64el cache-miss
+291 silly fetch manifest @esbuild/linux-ppc64@0.21.5
+292 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-ppc64 cache-miss
+293 silly fetch manifest @esbuild/linux-riscv64@0.21.5
+294 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-riscv64 cache-miss
+295 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2faix-ppc64 127ms (cache miss)
+296 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2faix-ppc64 set size:11964 disposed:false
+297 silly fetch manifest @esbuild/linux-s390x@0.21.5
+298 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-s390x cache-miss
+299 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fdarwin-arm64 137ms (cache miss)
+300 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fdarwin-arm64 set size:56522 disposed:false
+301 silly fetch manifest @esbuild/linux-x64@0.21.5
+302 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-x64 cache-miss
+303 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fandroid-arm 142ms (cache miss)
+304 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-arm set size:66430 disposed:false
+305 silly fetch manifest @esbuild/netbsd-x64@0.21.5
+306 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fnetbsd-x64 cache-miss
+307 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fdarwin-x64 146ms (cache miss)
+308 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fdarwin-x64 set size:56139 disposed:false
+309 silly fetch manifest @esbuild/openbsd-x64@0.21.5
+310 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fopenbsd-x64 cache-miss
+311 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-arm64 149ms (cache miss)
+312 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-arm64 set size:56265 disposed:false
+313 silly fetch manifest @esbuild/sunos-x64@0.21.5
+314 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fsunos-x64 cache-miss
+315 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-arm 152ms (cache miss)
+316 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-arm set size:55745 disposed:false
+317 silly fetch manifest @esbuild/win32-arm64@0.21.5
+318 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-arm64 cache-miss
+319 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2ffreebsd-x64 161ms (cache miss)
+320 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2ffreebsd-x64 set size:56334 disposed:false
+321 silly fetch manifest @esbuild/win32-ia32@0.21.5
+322 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-ia32 cache-miss
+323 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fandroid-x64 163ms (cache miss)
+324 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-x64 set size:56249 disposed:false
+325 silly fetch manifest @esbuild/win32-x64@0.21.5
+326 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-x64 cache-miss
+327 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2ffreebsd-arm64 175ms (cache miss)
+328 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2ffreebsd-arm64 set size:56073 disposed:false
+329 silly fetch manifest nanoid@^3.3.11
+330 silly packumentCache full:https://registry.npmmirror.com/nanoid cache-miss
+331 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-loong64 177ms (cache miss)
+332 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-loong64 set size:75803 disposed:false
+333 silly fetch manifest picocolors@^1.1.1
+334 silly packumentCache full:https://registry.npmmirror.com/picocolors cache-miss
+335 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fandroid-arm64 187ms (cache miss)
+336 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-arm64 set size:57033 disposed:false
+337 silly fetch manifest source-map-js@^1.2.1
+338 silly packumentCache full:https://registry.npmmirror.com/source-map-js cache-miss
+339 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-ia32 215ms (cache miss)
+340 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-ia32 set size:56431 disposed:false
+341 silly fetch manifest @types/estree@1.0.8
+342 silly packumentCache full:https://registry.npmmirror.com/@types%2festree cache-miss
+343 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-riscv64 219ms (cache miss)
+344 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-riscv64 set size:56450 disposed:false
+345 silly fetch manifest @rollup/rollup-darwin-arm64@4.52.5
+346 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-darwin-arm64 cache-miss
+347 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-ppc64 224ms (cache miss)
+348 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-ppc64 set size:56251 disposed:false
+349 silly fetch manifest @rollup/rollup-android-arm64@4.52.5
+350 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-android-arm64 cache-miss
+351 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-mips64el 229ms (cache miss)
+352 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-mips64el set size:56330 disposed:false
+353 silly fetch manifest @rollup/rollup-win32-arm64-msvc@4.52.5
+354 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-win32-arm64-msvc cache-miss
+355 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-s390x 110ms (cache miss)
+356 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-s390x set size:56350 disposed:false
+357 silly fetch manifest @rollup/rollup-freebsd-arm64@4.52.5
+358 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-freebsd-arm64 cache-miss
+359 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-x64 115ms (cache miss)
+360 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-x64 set size:56160 disposed:false
+361 silly fetch manifest @rollup/rollup-linux-arm64-gnu@4.52.5
+362 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-arm64-gnu cache-miss
+363 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fnetbsd-x64 116ms (cache miss)
+364 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fnetbsd-x64 set size:56262 disposed:false
+365 silly fetch manifest @rollup/rollup-linux-arm64-musl@4.52.5
+366 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-arm64-musl cache-miss
+367 http fetch GET 200 https://registry.npmmirror.com/picocolors 90ms (cache miss)
+368 silly packumentCache full:https://registry.npmmirror.com/picocolors set size:4040 disposed:false
+369 silly fetch manifest @rollup/rollup-android-arm-eabi@4.52.5
+370 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-android-arm-eabi cache-miss
+371 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fopenbsd-x64 125ms (cache miss)
+372 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fopenbsd-x64 set size:56300 disposed:false
+373 silly fetch manifest @rollup/rollup-linux-arm-gnueabihf@4.52.5
+374 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-arm-gnueabihf cache-miss
+375 http fetch GET 200 https://registry.npmmirror.com/source-map-js 92ms (cache miss)
+376 silly packumentCache full:https://registry.npmmirror.com/source-map-js set size:14399 disposed:false
+377 silly fetch manifest @rollup/rollup-linux-arm-musleabihf@4.52.5
+378 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-arm-musleabihf cache-miss
+379 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fwin32-ia32 125ms (cache miss)
+380 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-ia32 set size:56765 disposed:false
+381 silly fetch manifest @rollup/rollup-win32-ia32-msvc@4.52.5
+382 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-win32-ia32-msvc cache-miss
+383 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fwin32-arm64 140ms (cache miss)
+384 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-arm64 set size:56335 disposed:false
+385 silly fetch manifest @rollup/rollup-linux-loong64-gnu@4.52.5
+386 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-loong64-gnu cache-miss
+387 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fwin32-x64 136ms (cache miss)
+388 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-x64 set size:56686 disposed:false
+389 silly fetch manifest @rollup/rollup-linux-riscv64-gnu@4.52.5
+390 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-riscv64-gnu cache-miss
+391 http fetch GET 200 https://registry.npmmirror.com/@types%2festree 122ms (cache miss)
+392 silly packumentCache full:https://registry.npmmirror.com/@types%2festree set size:16110 disposed:false
+393 silly fetch manifest @rollup/rollup-linux-riscv64-musl@4.52.5
+394 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-riscv64-musl cache-miss
+395 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-freebsd-arm64 121ms (cache miss)
+396 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-freebsd-arm64 set size:30809 disposed:false
+397 silly fetch manifest @rollup/rollup-linux-ppc64-gnu@4.52.5
+398 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-ppc64-gnu cache-miss
+399 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fsunos-x64 220ms (cache miss)
+400 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fsunos-x64 set size:56314 disposed:false
+401 silly fetch manifest @rollup/rollup-linux-s390x-gnu@4.52.5
+402 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-s390x-gnu cache-miss
+403 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-darwin-arm64 155ms (cache miss)
+404 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-darwin-arm64 set size:61879 disposed:false
+405 silly fetch manifest @rollup/rollup-darwin-x64@4.52.5
+406 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-darwin-x64 cache-miss
+407 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-android-arm64 156ms (cache miss)
+408 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-android-arm64 set size:62190 disposed:false
+409 silly fetch manifest @rollup/rollup-win32-x64-gnu@4.52.5
+410 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-win32-x64-gnu cache-miss
+411 http fetch GET 200 https://registry.npmmirror.com/nanoid 220ms (cache miss)
+412 silly packumentCache full:https://registry.npmmirror.com/nanoid set size:45536 disposed:false
+413 silly fetch manifest @rollup/rollup-win32-x64-msvc@4.52.5
+414 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-win32-x64-msvc cache-miss
+415 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-win32-arm64-msvc 171ms (cache miss)
+416 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-win32-arm64-msvc set size:62277 disposed:false
+417 silly fetch manifest @rollup/rollup-freebsd-x64@4.52.5
+418 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-freebsd-x64 cache-miss
+419 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-arm64-musl 145ms (cache miss)
+420 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-arm64-musl set size:53272 disposed:false
+421 silly fetch manifest @rollup/rollup-linux-x64-gnu@4.52.5
+422 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-x64-gnu cache-miss
+423 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-loong64-gnu 129ms (cache miss)
+424 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-loong64-gnu set size:5650 disposed:false
+425 silly fetch manifest @rollup/rollup-linux-x64-musl@4.52.5
+426 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-x64-musl cache-miss
+427 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-arm-musleabihf 152ms (cache miss)
+428 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-arm-musleabihf set size:41311 disposed:false
+429 silly fetch manifest @rollup/rollup-openharmony-arm64@4.52.5
+430 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-openharmony-arm64 cache-miss
+431 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-android-arm-eabi 194ms (cache miss)
+432 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-android-arm-eabi set size:62103 disposed:false
+433 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-win32-ia32-msvc 192ms (cache miss)
+434 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-win32-ia32-msvc set size:62424 disposed:false
+435 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-riscv64-gnu 195ms (cache miss)
+436 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-riscv64-gnu set size:47622 disposed:false
+437 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-riscv64-musl 161ms (cache miss)
+438 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-riscv64-musl set size:15617 disposed:false
+439 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-ppc64-gnu 143ms (cache miss)
+440 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-ppc64-gnu set size:10515 disposed:false
+441 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-win32-x64-gnu 125ms (cache miss)
+442 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-win32-x64-gnu set size:4779 disposed:false
+443 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-arm64-gnu 260ms (cache miss)
+444 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-arm64-gnu set size:62128 disposed:false
+445 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-s390x-gnu 151ms (cache miss)
+446 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-s390x-gnu set size:42677 disposed:false
+447 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-arm-gnueabihf 255ms (cache miss)
+448 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-arm-gnueabihf set size:62634 disposed:false
+449 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-openharmony-arm64 100ms (cache miss)
+450 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-openharmony-arm64 set size:6279 disposed:false
+451 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-freebsd-x64 133ms (cache miss)
+452 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-freebsd-x64 set size:31201 disposed:false
+453 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-darwin-x64 160ms (cache miss)
+454 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-darwin-x64 set size:61756 disposed:false
+455 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-win32-x64-msvc 145ms (cache miss)
+456 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-win32-x64-msvc set size:61947 disposed:false
+457 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-x64-gnu 141ms (cache miss)
+458 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-x64-gnu set size:61791 disposed:false
+459 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-x64-musl 130ms (cache miss)
+460 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-x64-musl set size:61960 disposed:false
+461 silly placeDep ROOT @esbuild/aix-ppc64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+462 silly placeDep ROOT @esbuild/android-arm@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+463 silly placeDep ROOT @esbuild/android-arm64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+464 silly placeDep ROOT @esbuild/android-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+465 silly placeDep ROOT @esbuild/darwin-arm64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+466 silly placeDep ROOT @esbuild/darwin-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+467 silly placeDep ROOT @esbuild/freebsd-arm64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+468 silly placeDep ROOT @esbuild/freebsd-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+469 silly placeDep ROOT @esbuild/linux-arm@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+470 silly placeDep ROOT @esbuild/linux-arm64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+471 silly placeDep ROOT @esbuild/linux-ia32@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+472 silly placeDep ROOT @esbuild/linux-loong64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+473 silly placeDep ROOT @esbuild/linux-mips64el@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+474 silly placeDep ROOT @esbuild/linux-ppc64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+475 silly placeDep ROOT @esbuild/linux-riscv64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+476 silly placeDep ROOT @esbuild/linux-s390x@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+477 silly placeDep ROOT @esbuild/linux-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+478 silly placeDep ROOT @esbuild/netbsd-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+479 silly placeDep ROOT @esbuild/openbsd-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+480 silly placeDep ROOT @esbuild/sunos-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+481 silly placeDep ROOT @esbuild/win32-arm64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+482 silly placeDep ROOT @esbuild/win32-ia32@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+483 silly placeDep ROOT @esbuild/win32-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+484 silly placeDep ROOT nanoid@3.3.11 OK for: postcss@8.5.6 want: ^3.3.11
+485 silly placeDep ROOT picocolors@1.1.1 OK for: postcss@8.5.6 want: ^1.1.1
+486 silly placeDep ROOT source-map-js@1.2.1 OK for: postcss@8.5.6 want: ^1.2.1
+487 silly placeDep ROOT @rollup/rollup-android-arm-eabi@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+488 silly placeDep ROOT @rollup/rollup-android-arm64@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+489 silly placeDep ROOT @rollup/rollup-darwin-arm64@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+490 silly placeDep ROOT @rollup/rollup-darwin-x64@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+491 silly placeDep ROOT @rollup/rollup-freebsd-arm64@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+492 silly placeDep ROOT @rollup/rollup-freebsd-x64@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+493 silly placeDep ROOT @rollup/rollup-linux-arm-gnueabihf@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+494 silly placeDep ROOT @rollup/rollup-linux-arm-musleabihf@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+495 silly placeDep ROOT @rollup/rollup-linux-arm64-gnu@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+496 silly placeDep ROOT @rollup/rollup-linux-arm64-musl@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+497 silly placeDep ROOT @rollup/rollup-linux-loong64-gnu@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+498 silly placeDep ROOT @rollup/rollup-linux-ppc64-gnu@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+499 silly placeDep ROOT @rollup/rollup-linux-riscv64-gnu@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+500 silly placeDep ROOT @rollup/rollup-linux-riscv64-musl@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+501 silly placeDep ROOT @rollup/rollup-linux-s390x-gnu@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+502 silly placeDep ROOT @rollup/rollup-linux-x64-gnu@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+503 silly placeDep ROOT @rollup/rollup-linux-x64-musl@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+504 silly placeDep ROOT @rollup/rollup-openharmony-arm64@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+505 silly placeDep ROOT @rollup/rollup-win32-arm64-msvc@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+506 silly placeDep ROOT @rollup/rollup-win32-ia32-msvc@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+507 silly placeDep ROOT @rollup/rollup-win32-x64-gnu@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+508 silly placeDep ROOT @rollup/rollup-win32-x64-msvc@4.52.5 OK for: rollup@4.52.5 want: 4.52.5
+509 silly placeDep ROOT @types/estree@1.0.8 OK for: rollup@4.52.5 want: 1.0.8
+510 silly fetch manifest vue@3.5.22
+511 silly packumentCache full:https://registry.npmmirror.com/vue cache-hit
+512 silly placeDep ROOT @vue/compiler-dom@3.5.22 OK for: vue@3.5.22 want: 3.5.22
+513 silly placeDep ROOT @vue/compiler-sfc@3.5.22 OK for: vue@3.5.22 want: 3.5.22
+514 silly placeDep ROOT @vue/runtime-dom@3.5.22 OK for: vue@3.5.22 want: 3.5.22
+515 silly placeDep ROOT @vue/server-renderer@3.5.22 OK for: vue@3.5.22 want: 3.5.22
+516 silly placeDep ROOT @vue/shared@3.5.22 OK for: vue@3.5.22 want: 3.5.22
+517 silly fetch manifest @vue/compiler-core@3.5.22
+518 silly packumentCache full:https://registry.npmmirror.com/@vue%2fcompiler-core cache-miss
+519 silly fetch manifest @babel/parser@^7.28.4
+520 silly packumentCache full:https://registry.npmmirror.com/@babel%2fparser cache-miss
+521 silly fetch manifest estree-walker@^2.0.2
+522 silly packumentCache full:https://registry.npmmirror.com/estree-walker cache-miss
+523 silly fetch manifest magic-string@^0.30.19
+524 silly packumentCache full:https://registry.npmmirror.com/magic-string cache-miss
+525 silly fetch manifest @vue/compiler-core@3.5.22
+526 silly packumentCache full:https://registry.npmmirror.com/@vue%2fcompiler-core cache-miss
+527 silly fetch manifest @vue/compiler-ssr@3.5.22
+528 silly packumentCache full:https://registry.npmmirror.com/@vue%2fcompiler-ssr cache-miss
+529 silly fetch manifest csstype@^3.1.3
+530 silly packumentCache full:https://registry.npmmirror.com/csstype cache-miss
+531 silly fetch manifest @vue/reactivity@3.5.22
+532 silly packumentCache full:https://registry.npmmirror.com/@vue%2freactivity cache-miss
+533 silly fetch manifest @vue/runtime-core@3.5.22
+534 silly packumentCache full:https://registry.npmmirror.com/@vue%2fruntime-core cache-miss
+535 silly fetch manifest @vue/compiler-ssr@3.5.22
+536 silly packumentCache full:https://registry.npmmirror.com/@vue%2fcompiler-ssr cache-miss
+537 http fetch GET 200 https://registry.npmmirror.com/estree-walker 91ms (cache miss)
+538 silly packumentCache full:https://registry.npmmirror.com/estree-walker set size:11874 disposed:false
+539 http fetch GET 200 https://registry.npmmirror.com/csstype 101ms (cache miss)
+540 silly packumentCache full:https://registry.npmmirror.com/csstype set size:39527 disposed:false
+541 http fetch GET 200 https://registry.npmmirror.com/magic-string 117ms (cache miss)
+542 silly packumentCache full:https://registry.npmmirror.com/magic-string set size:56359 disposed:false
+543 http fetch GET 200 https://registry.npmmirror.com/@vue%2freactivity 137ms (cache miss)
+544 silly packumentCache full:https://registry.npmmirror.com/@vue%2freactivity set size:104836 disposed:false
+545 http fetch GET 200 https://registry.npmmirror.com/@vue%2fcompiler-ssr 142ms (cache miss)
+546 silly packumentCache full:https://registry.npmmirror.com/@vue%2fcompiler-ssr set size:101665 disposed:false
+547 http fetch GET 200 https://registry.npmmirror.com/@babel%2fparser 150ms (cache miss)
+548 silly packumentCache full:https://registry.npmmirror.com/@babel%2fparser set size:104506 disposed:false
+549 http fetch GET 200 https://registry.npmmirror.com/@vue%2fcompiler-ssr 154ms (cache miss)
+550 silly packumentCache full:https://registry.npmmirror.com/@vue%2fcompiler-ssr set size:101665 disposed:false
+551 silly packumentCache full:https://registry.npmmirror.com/@vue%2fcompiler-ssr dispose
+552 http fetch GET 200 https://registry.npmmirror.com/@vue%2fruntime-core 159ms (cache miss)
+553 silly packumentCache full:https://registry.npmmirror.com/@vue%2fruntime-core set size:105367 disposed:false
+554 http fetch GET 200 https://registry.npmmirror.com/@vue%2fcompiler-core 171ms (cache miss)
+555 silly packumentCache full:https://registry.npmmirror.com/@vue%2fcompiler-core set size:106725 disposed:false
+556 http fetch GET 200 https://registry.npmmirror.com/@vue%2fcompiler-core 177ms (cache miss)
+557 silly packumentCache full:https://registry.npmmirror.com/@vue%2fcompiler-core set size:106725 disposed:false
+558 silly packumentCache full:https://registry.npmmirror.com/@vue%2fcompiler-core dispose
+559 silly placeDep ROOT @vue/compiler-core@3.5.22 OK for: @vue/compiler-dom@3.5.22 want: 3.5.22
+560 silly fetch manifest entities@^4.5.0
+561 silly packumentCache full:https://registry.npmmirror.com/entities cache-miss
+562 http fetch GET 200 https://registry.npmmirror.com/entities 89ms (cache miss)
+563 silly packumentCache full:https://registry.npmmirror.com/entities set size:21836 disposed:false
+564 silly placeDep ROOT @babel/parser@7.28.5 OK for: @vue/compiler-core@3.5.22 want: ^7.28.4
+565 silly placeDep ROOT entities@4.5.0 OK for: @vue/compiler-core@3.5.22 want: ^4.5.0
+566 silly placeDep ROOT estree-walker@2.0.2 OK for: @vue/compiler-core@3.5.22 want: ^2.0.2
+567 silly fetch manifest @babel/types@^7.28.5
+568 silly packumentCache full:https://registry.npmmirror.com/@babel%2ftypes cache-miss
+569 http fetch GET 200 https://registry.npmmirror.com/@babel%2ftypes 75ms (cache miss)
+570 silly packumentCache full:https://registry.npmmirror.com/@babel%2ftypes set size:78641 disposed:false
+571 silly placeDep ROOT @babel/types@7.28.5 OK for: @babel/parser@7.28.5 want: ^7.28.5
+572 silly fetch manifest @babel/helper-string-parser@^7.27.1
+573 silly packumentCache full:https://registry.npmmirror.com/@babel%2fhelper-string-parser cache-miss
+574 silly fetch manifest @babel/helper-validator-identifier@^7.28.5
+575 silly packumentCache full:https://registry.npmmirror.com/@babel%2fhelper-validator-identifier cache-miss
+576 http fetch GET 200 https://registry.npmmirror.com/@babel%2fhelper-validator-identifier 73ms (cache miss)
+577 silly packumentCache full:https://registry.npmmirror.com/@babel%2fhelper-validator-identifier set size:22157 disposed:false
+578 http fetch GET 200 https://registry.npmmirror.com/@babel%2fhelper-string-parser 80ms (cache miss)
+579 silly packumentCache full:https://registry.npmmirror.com/@babel%2fhelper-string-parser set size:18235 disposed:false
+580 silly placeDep ROOT @babel/helper-string-parser@7.27.1 OK for: @babel/types@7.28.5 want: ^7.27.1
+581 silly placeDep ROOT @babel/helper-validator-identifier@7.28.5 OK for: @babel/types@7.28.5 want: ^7.28.5
+582 silly placeDep ROOT @vue/compiler-ssr@3.5.22 OK for: @vue/compiler-sfc@3.5.22 want: 3.5.22
+583 silly placeDep ROOT magic-string@0.30.21 OK for: @vue/compiler-sfc@3.5.22 want: ^0.30.19
+584 silly fetch manifest @jridgewell/sourcemap-codec@^1.5.5
+585 silly packumentCache full:https://registry.npmmirror.com/@jridgewell%2fsourcemap-codec cache-miss
+586 http fetch GET 200 https://registry.npmmirror.com/@jridgewell%2fsourcemap-codec 109ms (cache miss)
+587 silly packumentCache full:https://registry.npmmirror.com/@jridgewell%2fsourcemap-codec set size:14577 disposed:false
+588 silly placeDep ROOT @vue/reactivity@3.5.22 OK for: @vue/runtime-dom@3.5.22 want: 3.5.22
+589 silly placeDep ROOT @vue/runtime-core@3.5.22 OK for: @vue/runtime-dom@3.5.22 want: 3.5.22
+590 silly placeDep ROOT csstype@3.1.3 OK for: @vue/runtime-dom@3.5.22 want: ^3.1.3
+591 silly placeDep ROOT @jridgewell/sourcemap-codec@1.5.5 OK for: magic-string@0.30.21 want: ^1.5.5
+592 silly reify moves {}
+593 silly audit bulk request {
+593 silly audit   '@vitejs/plugin-vue': [ '5.2.4' ],
+593 silly audit   vite: [ '5.4.21' ],
+593 silly audit   vue: [ '3.5.22' ],
+593 silly audit   axios: [ '1.13.1' ],
+593 silly audit   pinia: [ '2.3.1' ],
+593 silly audit   'vue-router': [ '4.6.3' ],
+593 silly audit   'follow-redirects': [ '1.15.11' ],
+593 silly audit   'form-data': [ '4.0.4' ],
+593 silly audit   'proxy-from-env': [ '1.1.0' ],
+593 silly audit   asynckit: [ '0.4.0' ],
+593 silly audit   'combined-stream': [ '1.0.8' ],
+593 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+593 silly audit   hasown: [ '2.0.2' ],
+593 silly audit   'mime-types': [ '2.1.35' ],
+593 silly audit   'delayed-stream': [ '1.0.0' ],
+593 silly audit   'es-errors': [ '1.3.0' ],
+593 silly audit   'get-intrinsic': [ '1.3.0' ],
+593 silly audit   'has-tostringtag': [ '1.0.2' ],
+593 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+593 silly audit   'es-define-property': [ '1.0.1' ],
+593 silly audit   'es-object-atoms': [ '1.1.1' ],
+593 silly audit   'function-bind': [ '1.1.2' ],
+593 silly audit   'get-proto': [ '1.0.1' ],
+593 silly audit   gopd: [ '1.2.0' ],
+593 silly audit   'has-symbols': [ '1.1.0' ],
+593 silly audit   'math-intrinsics': [ '1.1.0' ],
+593 silly audit   'dunder-proto': [ '1.0.1' ],
+593 silly audit   'mime-db': [ '1.52.0' ],
+593 silly audit   '@vue/devtools-api': [ '6.6.4' ],
+593 silly audit   'vue-demi': [ '0.14.10' ],
+593 silly audit   esbuild: [ '0.21.5' ],
+593 silly audit   fsevents: [ '2.3.3' ],
+593 silly audit   postcss: [ '8.5.6' ],
+593 silly audit   rollup: [ '4.52.5' ],
+593 silly audit   '@esbuild/aix-ppc64': [ '0.21.5' ],
+593 silly audit   '@esbuild/android-arm': [ '0.21.5' ],
+593 silly audit   '@esbuild/android-arm64': [ '0.21.5' ],
+593 silly audit   '@esbuild/android-x64': [ '0.21.5' ],
+593 silly audit   '@esbuild/darwin-arm64': [ '0.21.5' ],
+593 silly audit   '@esbuild/darwin-x64': [ '0.21.5' ],
+593 silly audit   '@esbuild/freebsd-arm64': [ '0.21.5' ],
+593 silly audit   '@esbuild/freebsd-x64': [ '0.21.5' ],
+593 silly audit   '@esbuild/linux-arm': [ '0.21.5' ],
+593 silly audit   '@esbuild/linux-arm64': [ '0.21.5' ],
+593 silly audit   '@esbuild/linux-ia32': [ '0.21.5' ],
+593 silly audit   '@esbuild/linux-loong64': [ '0.21.5' ],
+593 silly audit   '@esbuild/linux-mips64el': [ '0.21.5' ],
+593 silly audit   '@esbuild/linux-ppc64': [ '0.21.5' ],
+593 silly audit   '@esbuild/linux-riscv64': [ '0.21.5' ],
+593 silly audit   '@esbuild/linux-s390x': [ '0.21.5' ],
+593 silly audit   '@esbuild/linux-x64': [ '0.21.5' ],
+593 silly audit   '@esbuild/netbsd-x64': [ '0.21.5' ],
+593 silly audit   '@esbuild/openbsd-x64': [ '0.21.5' ],
+593 silly audit   '@esbuild/sunos-x64': [ '0.21.5' ],
+593 silly audit   '@esbuild/win32-arm64': [ '0.21.5' ],
+593 silly audit   '@esbuild/win32-ia32': [ '0.21.5' ],
+593 silly audit   '@esbuild/win32-x64': [ '0.21.5' ],
+593 silly audit   nanoid: [ '3.3.11' ],
+593 silly audit   picocolors: [ '1.1.1' ],
+593 silly audit   'source-map-js': [ '1.2.1' ],
+593 silly audit   '@rollup/rollup-android-arm-eabi': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-android-arm64': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-darwin-arm64': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-darwin-x64': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-freebsd-arm64': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-freebsd-x64': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-linux-arm-gnueabihf': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-linux-arm-musleabihf': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-linux-arm64-gnu': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-linux-arm64-musl': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-linux-loong64-gnu': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-linux-ppc64-gnu': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-linux-riscv64-gnu': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-linux-riscv64-musl': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-linux-s390x-gnu': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-linux-x64-gnu': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-linux-x64-musl': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-openharmony-arm64': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-win32-arm64-msvc': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-win32-ia32-msvc': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-win32-x64-gnu': [ '4.52.5' ],
+593 silly audit   '@rollup/rollup-win32-x64-msvc': [ '4.52.5' ],
+593 silly audit   '@types/estree': [ '1.0.8' ],
+593 silly audit   '@vue/compiler-dom': [ '3.5.22' ],
+593 silly audit   '@vue/compiler-sfc': [ '3.5.22' ],
+593 silly audit   '@vue/runtime-dom': [ '3.5.22' ],
+593 silly audit   '@vue/server-renderer': [ '3.5.22' ],
+593 silly audit   '@vue/shared': [ '3.5.22' ],
+593 silly audit   '@vue/compiler-core': [ '3.5.22' ],
+593 silly audit   '@babel/parser': [ '7.28.5' ],
+593 silly audit   entities: [ '4.5.0' ],
+593 silly audit   'estree-walker': [ '2.0.2' ],
+593 silly audit   '@babel/types': [ '7.28.5' ],
+593 silly audit   '@babel/helper-string-parser': [ '7.27.1' ],
+593 silly audit   '@babel/helper-validator-identifier': [ '7.28.5' ],
+593 silly audit   '@vue/compiler-ssr': [ '3.5.22' ],
+593 silly audit   'magic-string': [ '0.30.21' ],
+593 silly audit   '@vue/reactivity': [ '3.5.22' ],
+593 silly audit   '@vue/runtime-core': [ '3.5.22' ],
+593 silly audit   csstype: [ '3.1.3' ],
+593 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ]
+593 silly audit }
+594 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@rollup\rollup-win32-ia32-msvc
+595 silly reify mark deleted [
+595 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@rollup\\rollup-win32-ia32-msvc'
+595 silly reify ]
+596 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@rollup\rollup-win32-arm64-msvc
+597 silly reify mark deleted [
+597 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@rollup\\rollup-win32-arm64-msvc'
+597 silly reify ]
+598 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@rollup\rollup-openharmony-arm64
+599 silly reify mark deleted [
+599 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@rollup\\rollup-openharmony-arm64'
+599 silly reify ]
+600 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@rollup\rollup-linux-x64-musl
+601 silly reify mark deleted [
+601 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@rollup\\rollup-linux-x64-musl'
+601 silly reify ]
+602 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@rollup\rollup-linux-x64-gnu
+603 silly reify mark deleted [
+603 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@rollup\\rollup-linux-x64-gnu'
+603 silly reify ]
+604 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@rollup\rollup-linux-s390x-gnu
+605 silly reify mark deleted [
+605 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@rollup\\rollup-linux-s390x-gnu'
+605 silly reify ]
+606 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@rollup\rollup-linux-riscv64-musl
+607 silly reify mark deleted [
+607 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@rollup\\rollup-linux-riscv64-musl'
+607 silly reify ]
+608 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@rollup\rollup-linux-riscv64-gnu
+609 silly reify mark deleted [
+609 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@rollup\\rollup-linux-riscv64-gnu'
+609 silly reify ]
+610 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@rollup\rollup-linux-ppc64-gnu
+611 silly reify mark deleted [
+611 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@rollup\\rollup-linux-ppc64-gnu'
+611 silly reify ]
+612 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@rollup\rollup-linux-loong64-gnu
+613 silly reify mark deleted [
+613 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@rollup\\rollup-linux-loong64-gnu'
+613 silly reify ]
+614 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@rollup\rollup-linux-arm64-musl
+615 silly reify mark deleted [
+615 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@rollup\\rollup-linux-arm64-musl'
+615 silly reify ]
+616 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@rollup\rollup-linux-arm64-gnu
+617 silly reify mark deleted [
+617 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@rollup\\rollup-linux-arm64-gnu'
+617 silly reify ]
+618 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@rollup\rollup-linux-arm-musleabihf
+619 silly reify mark deleted [
+619 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@rollup\\rollup-linux-arm-musleabihf'
+619 silly reify ]
+620 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@rollup\rollup-linux-arm-gnueabihf
+621 silly reify mark deleted [
+621 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@rollup\\rollup-linux-arm-gnueabihf'
+621 silly reify ]
+622 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@rollup\rollup-freebsd-x64
+623 silly reify mark deleted [
+623 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@rollup\\rollup-freebsd-x64'
+623 silly reify ]
+624 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@rollup\rollup-freebsd-arm64
+625 silly reify mark deleted [
+625 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@rollup\\rollup-freebsd-arm64'
+625 silly reify ]
+626 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@rollup\rollup-darwin-x64
+627 silly reify mark deleted [
+627 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@rollup\\rollup-darwin-x64'
+627 silly reify ]
+628 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@rollup\rollup-darwin-arm64
+629 silly reify mark deleted [
+629 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@rollup\\rollup-darwin-arm64'
+629 silly reify ]
+630 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@rollup\rollup-android-arm64
+631 silly reify mark deleted [
+631 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@rollup\\rollup-android-arm64'
+631 silly reify ]
+632 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@rollup\rollup-android-arm-eabi
+633 silly reify mark deleted [
+633 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@rollup\\rollup-android-arm-eabi'
+633 silly reify ]
+634 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\win32-ia32
+635 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\win32-ia32' ]
+636 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\win32-arm64
+637 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\win32-arm64' ]
+638 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\sunos-x64
+639 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\sunos-x64' ]
+640 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\openbsd-x64
+641 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\openbsd-x64' ]
+642 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\netbsd-x64
+643 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\netbsd-x64' ]
+644 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\linux-x64
+645 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\linux-x64' ]
+646 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\linux-s390x
+647 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\linux-s390x' ]
+648 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\linux-riscv64
+649 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\linux-riscv64' ]
+650 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\linux-ppc64
+651 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\linux-ppc64' ]
+652 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\linux-mips64el
+653 silly reify mark deleted [
+653 silly reify   'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\linux-mips64el'
+653 silly reify ]
+654 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\linux-loong64
+655 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\linux-loong64' ]
+656 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\linux-ia32
+657 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\linux-ia32' ]
+658 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\linux-arm64
+659 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\linux-arm64' ]
+660 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\linux-arm
+661 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\linux-arm' ]
+662 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\freebsd-x64
+663 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\freebsd-x64' ]
+664 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\freebsd-arm64
+665 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\freebsd-arm64' ]
+666 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\darwin-x64
+667 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\darwin-x64' ]
+668 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\darwin-arm64
+669 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\darwin-arm64' ]
+670 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\android-x64
+671 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\android-x64' ]
+672 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\android-arm64
+673 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\android-arm64' ]
+674 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\android-arm
+675 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\android-arm' ]
+676 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\@esbuild\aix-ppc64
+677 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\@esbuild\\aix-ppc64' ]
+678 verbose reify failed optional dependency D:\wuhu\yahuhu\frontend\node_modules\fsevents
+679 silly reify mark deleted [ 'D:\\wuhu\\yahuhu\\frontend\\node_modules\\fsevents' ]
+680 http cache @jridgewell/sourcemap-codec@https://registry.npmmirror.com/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz 0ms (cache hit)
+681 http cache @vue/reactivity@https://registry.npmmirror.com/@vue/reactivity/-/reactivity-3.5.22.tgz 0ms (cache hit)
+682 http cache @vue/runtime-core@https://registry.npmmirror.com/@vue/runtime-core/-/runtime-core-3.5.22.tgz 0ms (cache hit)
+683 http cache @vue/compiler-ssr@https://registry.npmmirror.com/@vue/compiler-ssr/-/compiler-ssr-3.5.22.tgz 0ms (cache hit)
+684 http cache csstype@https://registry.npmmirror.com/csstype/-/csstype-3.1.3.tgz 0ms (cache hit)
+685 http cache magic-string@https://registry.npmmirror.com/magic-string/-/magic-string-0.30.21.tgz 0ms (cache hit)
+686 http cache estree-walker@https://registry.npmmirror.com/estree-walker/-/estree-walker-2.0.2.tgz 0ms (cache hit)
+687 http cache @babel/helper-validator-identifier@https://registry.npmmirror.com/@babel/helper-validator-identifier/-/helper-validator-identifier-7.28.5.tgz 0ms (cache hit)
+688 http cache @babel/types@https://registry.npmmirror.com/@babel/types/-/types-7.28.5.tgz 0ms (cache hit)
+689 http cache @babel/parser@https://registry.npmmirror.com/@babel/parser/-/parser-7.28.5.tgz 0ms (cache hit)
+690 http cache @vue/server-renderer@https://registry.npmmirror.com/@vue/server-renderer/-/server-renderer-3.5.22.tgz 0ms (cache hit)
+691 http cache @babel/helper-string-parser@https://registry.npmmirror.com/@babel/helper-string-parser/-/helper-string-parser-7.27.1.tgz 0ms (cache hit)
+692 http cache @vue/shared@https://registry.npmmirror.com/@vue/shared/-/shared-3.5.22.tgz 0ms (cache hit)
+693 http cache @vue/runtime-dom@https://registry.npmmirror.com/@vue/runtime-dom/-/runtime-dom-3.5.22.tgz 0ms (cache hit)
+694 http cache @vue/compiler-core@https://registry.npmmirror.com/@vue/compiler-core/-/compiler-core-3.5.22.tgz 0ms (cache hit)
+695 http cache @vue/compiler-dom@https://registry.npmmirror.com/@vue/compiler-dom/-/compiler-dom-3.5.22.tgz 0ms (cache hit)
+696 http cache @types/estree@https://registry.npmmirror.com/@types/estree/-/estree-1.0.8.tgz 0ms (cache hit)
+697 http cache entities@https://registry.npmmirror.com/entities/-/entities-4.5.0.tgz 0ms (cache hit)
+698 http cache @vue/compiler-sfc@https://registry.npmmirror.com/@vue/compiler-sfc/-/compiler-sfc-3.5.22.tgz 0ms (cache hit)
+699 http cache @rollup/rollup-win32-x64-msvc@https://registry.npmmirror.com/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.52.5.tgz 0ms (cache hit)
+700 http cache source-map-js@https://registry.npmmirror.com/source-map-js/-/source-map-js-1.2.1.tgz 0ms (cache hit)
+701 http cache @esbuild/win32-x64@https://registry.npmmirror.com/@esbuild/win32-x64/-/win32-x64-0.21.5.tgz 0ms (cache hit)
+702 http cache nanoid@https://registry.npmmirror.com/nanoid/-/nanoid-3.3.11.tgz 0ms (cache hit)
+703 http cache @rollup/rollup-win32-x64-gnu@https://registry.npmmirror.com/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.52.5.tgz 0ms (cache hit)
+704 http cache rollup@https://registry.npmmirror.com/rollup/-/rollup-4.52.5.tgz 0ms (cache hit)
+705 http cache esbuild@https://registry.npmmirror.com/esbuild/-/esbuild-0.21.5.tgz 0ms (cache hit)
+706 http cache @vue/devtools-api@https://registry.npmmirror.com/@vue/devtools-api/-/devtools-api-6.6.4.tgz 0ms (cache hit)
+707 http cache vue-demi@https://registry.npmmirror.com/vue-demi/-/vue-demi-0.14.10.tgz 0ms (cache hit)
+708 http cache postcss@https://registry.npmmirror.com/postcss/-/postcss-8.5.6.tgz 0ms (cache hit)
+709 http cache picocolors@https://registry.npmmirror.com/picocolors/-/picocolors-1.1.1.tgz 0ms (cache hit)
+710 http cache math-intrinsics@https://registry.npmmirror.com/math-intrinsics/-/math-intrinsics-1.1.0.tgz 0ms (cache hit)
+711 http cache mime-db@https://registry.npmmirror.com/mime-db/-/mime-db-1.52.0.tgz 0ms (cache hit)
+712 http cache dunder-proto@https://registry.npmmirror.com/dunder-proto/-/dunder-proto-1.0.1.tgz 0ms (cache hit)
+713 http cache has-symbols@https://registry.npmmirror.com/has-symbols/-/has-symbols-1.1.0.tgz 0ms (cache hit)
+714 http cache gopd@https://registry.npmmirror.com/gopd/-/gopd-1.2.0.tgz 0ms (cache hit)
+715 http cache function-bind@https://registry.npmmirror.com/function-bind/-/function-bind-1.1.2.tgz 0ms (cache hit)
+716 http cache es-object-atoms@https://registry.npmmirror.com/es-object-atoms/-/es-object-atoms-1.1.1.tgz 0ms (cache hit)
+717 http cache get-proto@https://registry.npmmirror.com/get-proto/-/get-proto-1.0.1.tgz 0ms (cache hit)
+718 http cache es-define-property@https://registry.npmmirror.com/es-define-property/-/es-define-property-1.0.1.tgz 0ms (cache hit)
+719 http cache call-bind-apply-helpers@https://registry.npmmirror.com/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz 0ms (cache hit)
+720 http cache es-errors@https://registry.npmmirror.com/es-errors/-/es-errors-1.3.0.tgz 0ms (cache hit)
+721 http cache get-intrinsic@https://registry.npmmirror.com/get-intrinsic/-/get-intrinsic-1.3.0.tgz 0ms (cache hit)
+722 http cache mime-types@https://registry.npmmirror.com/mime-types/-/mime-types-2.1.35.tgz 0ms (cache hit)
+723 http cache has-tostringtag@https://registry.npmmirror.com/has-tostringtag/-/has-tostringtag-1.0.2.tgz 0ms (cache hit)
+724 http cache hasown@https://registry.npmmirror.com/hasown/-/hasown-2.0.2.tgz 0ms (cache hit)
+725 http cache delayed-stream@https://registry.npmmirror.com/delayed-stream/-/delayed-stream-1.0.0.tgz 0ms (cache hit)
+726 http cache combined-stream@https://registry.npmmirror.com/combined-stream/-/combined-stream-1.0.8.tgz 0ms (cache hit)
+727 http cache es-set-tostringtag@https://registry.npmmirror.com/es-set-tostringtag/-/es-set-tostringtag-2.1.0.tgz 0ms (cache hit)
+728 http cache form-data@https://registry.npmmirror.com/form-data/-/form-data-4.0.4.tgz 0ms (cache hit)
+729 http cache follow-redirects@https://registry.npmmirror.com/follow-redirects/-/follow-redirects-1.15.11.tgz 1ms (cache hit)
+730 http cache proxy-from-env@https://registry.npmmirror.com/proxy-from-env/-/proxy-from-env-1.1.0.tgz 0ms (cache hit)
+731 http cache pinia@https://registry.npmmirror.com/pinia/-/pinia-2.3.1.tgz 0ms (cache hit)
+732 http cache @vitejs/plugin-vue@https://registry.npmmirror.com/@vitejs/plugin-vue/-/plugin-vue-5.2.4.tgz 0ms (cache hit)
+733 http cache asynckit@https://registry.npmmirror.com/asynckit/-/asynckit-0.4.0.tgz 0ms (cache hit)
+734 http cache vue-router@https://registry.npmmirror.com/vue-router/-/vue-router-4.6.3.tgz 0ms (cache hit)
+735 silly tarball no local data for @jridgewell/sourcemap-codec@https://registry.npmmirror.com/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz. Extracting by manifest.
+736 silly tarball no local data for @vue/reactivity@https://registry.npmmirror.com/@vue/reactivity/-/reactivity-3.5.22.tgz. Extracting by manifest.
+737 silly tarball no local data for @vue/runtime-core@https://registry.npmmirror.com/@vue/runtime-core/-/runtime-core-3.5.22.tgz. Extracting by manifest.
+738 silly tarball no local data for @vue/compiler-ssr@https://registry.npmmirror.com/@vue/compiler-ssr/-/compiler-ssr-3.5.22.tgz. Extracting by manifest.
+739 silly tarball no local data for csstype@https://registry.npmmirror.com/csstype/-/csstype-3.1.3.tgz. Extracting by manifest.
+740 silly tarball no local data for magic-string@https://registry.npmmirror.com/magic-string/-/magic-string-0.30.21.tgz. Extracting by manifest.
+741 silly tarball no local data for estree-walker@https://registry.npmmirror.com/estree-walker/-/estree-walker-2.0.2.tgz. Extracting by manifest.
+742 silly tarball no local data for @babel/helper-validator-identifier@https://registry.npmmirror.com/@babel/helper-validator-identifier/-/helper-validator-identifier-7.28.5.tgz. Extracting by manifest.
+743 http cache axios@https://registry.npmmirror.com/axios/-/axios-1.13.1.tgz 0ms (cache hit)
+744 silly tarball no local data for @babel/types@https://registry.npmmirror.com/@babel/types/-/types-7.28.5.tgz. Extracting by manifest.
+745 http cache vue@https://registry.npmmirror.com/vue/-/vue-3.5.22.tgz 0ms (cache hit)
+746 silly tarball no local data for @babel/parser@https://registry.npmmirror.com/@babel/parser/-/parser-7.28.5.tgz. Extracting by manifest.
+747 silly tarball no local data for @vue/server-renderer@https://registry.npmmirror.com/@vue/server-renderer/-/server-renderer-3.5.22.tgz. Extracting by manifest.
+748 http cache vite@https://registry.npmmirror.com/vite/-/vite-5.4.21.tgz 0ms (cache hit)
+749 silly tarball no local data for @babel/helper-string-parser@https://registry.npmmirror.com/@babel/helper-string-parser/-/helper-string-parser-7.27.1.tgz. Extracting by manifest.
+750 silly tarball no local data for @vue/shared@https://registry.npmmirror.com/@vue/shared/-/shared-3.5.22.tgz. Extracting by manifest.
+751 silly tarball no local data for @vue/runtime-dom@https://registry.npmmirror.com/@vue/runtime-dom/-/runtime-dom-3.5.22.tgz. Extracting by manifest.
+752 silly tarball no local data for @vue/compiler-core@https://registry.npmmirror.com/@vue/compiler-core/-/compiler-core-3.5.22.tgz. Extracting by manifest.
+753 silly tarball no local data for @vue/compiler-dom@https://registry.npmmirror.com/@vue/compiler-dom/-/compiler-dom-3.5.22.tgz. Extracting by manifest.
+754 silly tarball no local data for @types/estree@https://registry.npmmirror.com/@types/estree/-/estree-1.0.8.tgz. Extracting by manifest.
+755 silly tarball no local data for entities@https://registry.npmmirror.com/entities/-/entities-4.5.0.tgz. Extracting by manifest.
+756 silly tarball no local data for @vue/compiler-sfc@https://registry.npmmirror.com/@vue/compiler-sfc/-/compiler-sfc-3.5.22.tgz. Extracting by manifest.
+757 silly tarball no local data for @rollup/rollup-win32-x64-msvc@https://registry.npmmirror.com/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.52.5.tgz. Extracting by manifest.
+758 silly tarball no local data for source-map-js@https://registry.npmmirror.com/source-map-js/-/source-map-js-1.2.1.tgz. Extracting by manifest.
+759 silly tarball no local data for @esbuild/win32-x64@https://registry.npmmirror.com/@esbuild/win32-x64/-/win32-x64-0.21.5.tgz. Extracting by manifest.
+760 silly tarball no local data for nanoid@https://registry.npmmirror.com/nanoid/-/nanoid-3.3.11.tgz. Extracting by manifest.
+761 silly tarball no local data for @rollup/rollup-win32-x64-gnu@https://registry.npmmirror.com/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.52.5.tgz. Extracting by manifest.
+762 silly tarball no local data for rollup@https://registry.npmmirror.com/rollup/-/rollup-4.52.5.tgz. Extracting by manifest.
+763 silly tarball no local data for esbuild@https://registry.npmmirror.com/esbuild/-/esbuild-0.21.5.tgz. Extracting by manifest.
+764 silly tarball no local data for @vue/devtools-api@https://registry.npmmirror.com/@vue/devtools-api/-/devtools-api-6.6.4.tgz. Extracting by manifest.
+765 silly tarball no local data for vue-demi@https://registry.npmmirror.com/vue-demi/-/vue-demi-0.14.10.tgz. Extracting by manifest.
+766 silly tarball no local data for postcss@https://registry.npmmirror.com/postcss/-/postcss-8.5.6.tgz. Extracting by manifest.
+767 silly tarball no local data for picocolors@https://registry.npmmirror.com/picocolors/-/picocolors-1.1.1.tgz. Extracting by manifest.
+768 silly tarball no local data for math-intrinsics@https://registry.npmmirror.com/math-intrinsics/-/math-intrinsics-1.1.0.tgz. Extracting by manifest.
+769 silly tarball no local data for mime-db@https://registry.npmmirror.com/mime-db/-/mime-db-1.52.0.tgz. Extracting by manifest.
+770 silly tarball no local data for dunder-proto@https://registry.npmmirror.com/dunder-proto/-/dunder-proto-1.0.1.tgz. Extracting by manifest.
+771 silly tarball no local data for has-symbols@https://registry.npmmirror.com/has-symbols/-/has-symbols-1.1.0.tgz. Extracting by manifest.
+772 silly tarball no local data for gopd@https://registry.npmmirror.com/gopd/-/gopd-1.2.0.tgz. Extracting by manifest.
+773 silly tarball no local data for function-bind@https://registry.npmmirror.com/function-bind/-/function-bind-1.1.2.tgz. Extracting by manifest.
+774 silly tarball no local data for es-object-atoms@https://registry.npmmirror.com/es-object-atoms/-/es-object-atoms-1.1.1.tgz. Extracting by manifest.
+775 silly tarball no local data for get-proto@https://registry.npmmirror.com/get-proto/-/get-proto-1.0.1.tgz. Extracting by manifest.
+776 silly tarball no local data for es-define-property@https://registry.npmmirror.com/es-define-property/-/es-define-property-1.0.1.tgz. Extracting by manifest.
+777 silly tarball no local data for call-bind-apply-helpers@https://registry.npmmirror.com/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz. Extracting by manifest.
+778 silly tarball no local data for es-errors@https://registry.npmmirror.com/es-errors/-/es-errors-1.3.0.tgz. Extracting by manifest.
+779 silly tarball no local data for get-intrinsic@https://registry.npmmirror.com/get-intrinsic/-/get-intrinsic-1.3.0.tgz. Extracting by manifest.
+780 silly tarball no local data for mime-types@https://registry.npmmirror.com/mime-types/-/mime-types-2.1.35.tgz. Extracting by manifest.
+781 silly tarball no local data for has-tostringtag@https://registry.npmmirror.com/has-tostringtag/-/has-tostringtag-1.0.2.tgz. Extracting by manifest.
+782 silly tarball no local data for hasown@https://registry.npmmirror.com/hasown/-/hasown-2.0.2.tgz. Extracting by manifest.
+783 silly tarball no local data for delayed-stream@https://registry.npmmirror.com/delayed-stream/-/delayed-stream-1.0.0.tgz. Extracting by manifest.
+784 silly tarball no local data for combined-stream@https://registry.npmmirror.com/combined-stream/-/combined-stream-1.0.8.tgz. Extracting by manifest.
+785 silly tarball no local data for es-set-tostringtag@https://registry.npmmirror.com/es-set-tostringtag/-/es-set-tostringtag-2.1.0.tgz. Extracting by manifest.
+786 silly tarball no local data for form-data@https://registry.npmmirror.com/form-data/-/form-data-4.0.4.tgz. Extracting by manifest.
+787 silly tarball no local data for follow-redirects@https://registry.npmmirror.com/follow-redirects/-/follow-redirects-1.15.11.tgz. Extracting by manifest.
+788 silly tarball no local data for proxy-from-env@https://registry.npmmirror.com/proxy-from-env/-/proxy-from-env-1.1.0.tgz. Extracting by manifest.
+789 silly tarball no local data for pinia@https://registry.npmmirror.com/pinia/-/pinia-2.3.1.tgz. Extracting by manifest.
+790 silly tarball no local data for @vitejs/plugin-vue@https://registry.npmmirror.com/@vitejs/plugin-vue/-/plugin-vue-5.2.4.tgz. Extracting by manifest.
+791 silly tarball no local data for asynckit@https://registry.npmmirror.com/asynckit/-/asynckit-0.4.0.tgz. Extracting by manifest.
+792 silly tarball no local data for vue-router@https://registry.npmmirror.com/vue-router/-/vue-router-4.6.3.tgz. Extracting by manifest.
+793 http fetch POST 404 https://registry.npmmirror.com/-/npm/v1/security/advisories/bulk 106ms
+794 verbose audit error HttpErrorGeneral: 404 Not Found - POST https://registry.npmmirror.com/-/npm/v1/security/advisories/bulk - [NOT_IMPLEMENTED] /-/npm/v1/security/* not implemented yet
+794 verbose audit error     at D:\nodejs\node_modules\npm\node_modules\npm-registry-fetch\lib\check-response.js:103:15
+794 verbose audit error     at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+794 verbose audit error     at async #getReport (D:\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:275:19)
+794 verbose audit error     at async AuditReport.run (D:\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:100:19) {
+794 verbose audit error   headers: [Object: null prototype] {
+794 verbose audit error     server: [ 'Tengine' ],
+794 verbose audit error     date: [ 'Mon, 03 Nov 2025 10:33:58 GMT' ],
+794 verbose audit error     'content-type': [ 'application/json' ],
+794 verbose audit error     'transfer-encoding': [ 'chunked' ],
+794 verbose audit error     connection: [ 'keep-alive' ],
+794 verbose audit error     'strict-transport-security': [ 'max-age=5184000' ],
+794 verbose audit error     via: [ 'kunlun7.cn1077[,404666]' ],
+794 verbose audit error     'timing-allow-origin': [ '*' ],
+794 verbose audit error     eagleid: [ '7105b7ab17621660380231064e' ],
+794 verbose audit error     'x-fetch-attempts': [ '1' ]
+794 verbose audit error   },
+794 verbose audit error   statusCode: 404,
+794 verbose audit error   code: 'E404',
+794 verbose audit error   method: 'POST',
+794 verbose audit error   uri: 'https://registry.npmmirror.com/-/npm/v1/security/advisories/bulk',
+794 verbose audit error   body: {
+794 verbose audit error     error: '[NOT_IMPLEMENTED] /-/npm/v1/security/* not implemented yet'
+794 verbose audit error   },
+794 verbose audit error   pkgid: undefined
+794 verbose audit error }
+795 silly audit error [object Object]
+796 silly audit report null
+797 silly tarball no local data for axios@https://registry.npmmirror.com/axios/-/axios-1.13.1.tgz. Extracting by manifest.
+798 silly tarball no local data for vue@https://registry.npmmirror.com/vue/-/vue-3.5.22.tgz. Extracting by manifest.
+799 silly tarball no local data for vite@https://registry.npmmirror.com/vite/-/vite-5.4.21.tgz. Extracting by manifest.
+800 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/helper-validator-identifier/7.28.5/helper-validator-identifier-7.28.5.tgz 886ms (cache miss)
+801 http fetch GET 200 https://cdn.npmmirror.com/packages/%40types/estree/1.0.8/estree-1.0.8.tgz 903ms (cache miss)
+802 http fetch GET 200 https://cdn.npmmirror.com/packages/estree-walker/2.0.2/estree-walker-2.0.2.tgz 911ms (cache miss)
+803 http fetch GET 200 https://cdn.npmmirror.com/packages/%40vue/shared/3.5.22/shared-3.5.22.tgz 910ms (cache miss)
+804 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/helper-string-parser/7.27.1/helper-string-parser-7.27.1.tgz 912ms (cache miss)
+805 http fetch GET 200 https://cdn.npmmirror.com/packages/%40vue/devtools-api/6.6.4/devtools-api-6.6.4.tgz 913ms (cache miss)
+806 http fetch GET 200 https://cdn.npmmirror.com/packages/nanoid/3.3.11/nanoid-3.3.11.tgz 937ms (cache miss)
+807 http fetch GET 200 https://cdn.npmmirror.com/packages/math-intrinsics/1.1.0/math-intrinsics-1.1.0.tgz 939ms (cache miss)
+808 http fetch GET 200 https://cdn.npmmirror.com/packages/vue-demi/0.14.10/vue-demi-0.14.10.tgz 952ms (cache miss)
+809 http fetch GET 200 https://cdn.npmmirror.com/packages/gopd/1.2.0/gopd-1.2.0.tgz 950ms (cache miss)
+810 http fetch GET 200 https://cdn.npmmirror.com/packages/has-symbols/1.1.0/has-symbols-1.1.0.tgz 952ms (cache miss)
+811 http fetch GET 200 https://cdn.npmmirror.com/packages/mime-types/2.1.35/mime-types-2.1.35.tgz 949ms (cache miss)
+812 http fetch GET 200 https://cdn.npmmirror.com/packages/es-errors/1.3.0/es-errors-1.3.0.tgz 952ms (cache miss)
+813 http fetch GET 200 https://cdn.npmmirror.com/packages/follow-redirects/1.15.11/follow-redirects-1.15.11.tgz 949ms (cache miss)
+814 http fetch GET 200 https://cdn.npmmirror.com/packages/picocolors/1.1.1/picocolors-1.1.1.tgz 969ms (cache miss)
+815 http fetch GET 200 https://cdn.npmmirror.com/packages/%40vue/compiler-ssr/3.5.22/compiler-ssr-3.5.22.tgz 990ms (cache miss)
+816 http fetch GET 200 https://cdn.npmmirror.com/packages/es-object-atoms/1.1.1/es-object-atoms-1.1.1.tgz 976ms (cache miss)
+817 http fetch GET 200 https://cdn.npmmirror.com/packages/es-define-property/1.0.1/es-define-property-1.0.1.tgz 991ms (cache miss)
+818 http fetch GET 200 https://cdn.npmmirror.com/packages/asynckit/0.4.0/asynckit-0.4.0.tgz 995ms (cache miss)
+819 http fetch GET 200 https://cdn.npmmirror.com/packages/proxy-from-env/1.1.0/proxy-from-env-1.1.0.tgz 998ms (cache miss)
+820 http fetch GET 200 https://cdn.npmmirror.com/packages/combined-stream/1.0.8/combined-stream-1.0.8.tgz 1018ms (cache miss)
+821 http fetch GET 200 https://cdn.npmmirror.com/packages/delayed-stream/1.0.0/delayed-stream-1.0.0.tgz 1052ms (cache miss)
+822 http fetch GET 200 https://cdn.npmmirror.com/packages/esbuild/0.21.5/esbuild-0.21.5.tgz 1161ms (cache miss)
+823 http fetch GET 200 https://cdn.npmmirror.com/packages/mime-db/1.52.0/mime-db-1.52.0.tgz 1164ms (cache miss)
+824 http fetch GET 200 https://cdn.npmmirror.com/packages/hasown/2.0.2/hasown-2.0.2.tgz 1190ms (cache miss)
+825 http fetch GET 200 https://cdn.npmmirror.com/packages/es-set-tostringtag/2.1.0/es-set-tostringtag-2.1.0.tgz 1191ms (cache miss)
+826 http fetch GET 200 https://cdn.npmmirror.com/packages/form-data/4.0.4/form-data-4.0.4.tgz 1199ms (cache miss)
+827 http fetch GET 200 https://cdn.npmmirror.com/packages/get-intrinsic/1.3.0/get-intrinsic-1.3.0.tgz 1208ms (cache miss)
+828 http fetch GET 200 https://cdn.npmmirror.com/packages/%40vitejs/plugin-vue/5.2.4/plugin-vue-5.2.4.tgz 1276ms (cache miss)
+829 http fetch GET 200 https://cdn.npmmirror.com/packages/function-bind/1.1.2/function-bind-1.1.2.tgz 1296ms (cache miss)
+830 http fetch GET 200 https://cdn.npmmirror.com/packages/get-proto/1.0.1/get-proto-1.0.1.tgz 1303ms (cache miss)
+831 http fetch GET 200 https://cdn.npmmirror.com/packages/dunder-proto/1.0.1/dunder-proto-1.0.1.tgz 1314ms (cache miss)
+832 http fetch GET 200 https://cdn.npmmirror.com/packages/%40vue/server-renderer/3.5.22/server-renderer-3.5.22.tgz 1378ms (cache miss)
+833 http fetch GET 200 https://cdn.npmmirror.com/packages/has-tostringtag/1.0.2/has-tostringtag-1.0.2.tgz 1363ms (cache miss)
+834 http fetch GET 200 https://cdn.npmmirror.com/packages/%40vue/reactivity/3.5.22/reactivity-3.5.22.tgz 1407ms (cache miss)
+835 http fetch GET 200 https://cdn.npmmirror.com/packages/magic-string/0.30.21/magic-string-0.30.21.tgz 1443ms (cache miss)
+836 http fetch GET 200 https://cdn.npmmirror.com/packages/call-bind-apply-helpers/1.0.2/call-bind-apply-helpers-1.0.2.tgz 1439ms (cache miss)
+837 http fetch GET 200 https://cdn.npmmirror.com/packages/pinia/2.3.1/pinia-2.3.1.tgz 1435ms (cache miss)
+838 http fetch GET 200 https://cdn.npmmirror.com/packages/%40vue/compiler-core/3.5.22/compiler-core-3.5.22.tgz 1457ms (cache miss)
+839 http fetch GET 200 https://cdn.npmmirror.com/packages/csstype/3.1.3/csstype-3.1.3.tgz 1479ms (cache miss)
+840 http fetch GET 200 https://cdn.npmmirror.com/packages/%40vue/runtime-core/3.5.22/runtime-core-3.5.22.tgz 1489ms (cache miss)
+841 http fetch GET 200 https://cdn.npmmirror.com/packages/source-map-js/1.2.1/source-map-js-1.2.1.tgz 1480ms (cache miss)
+842 http fetch GET 200 https://cdn.npmmirror.com/packages/%40vue/compiler-dom/3.5.22/compiler-dom-3.5.22.tgz 1486ms (cache miss)
+843 http fetch GET 200 https://cdn.npmmirror.com/packages/%40vue/runtime-dom/3.5.22/runtime-dom-3.5.22.tgz 1594ms (cache miss)
+844 http fetch GET 200 https://cdn.npmmirror.com/packages/%40jridgewell/sourcemap-codec/1.5.5/sourcemap-codec-1.5.5.tgz 1641ms (cache miss)
+845 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/parser/7.28.5/parser-7.28.5.tgz 1660ms (cache miss)
+846 http fetch GET 200 https://cdn.npmmirror.com/packages/%40rollup/rollup-win32-x64-gnu/4.52.5/rollup-win32-x64-gnu-4.52.5.tgz 1664ms (cache miss)
+847 http fetch GET 200 https://cdn.npmmirror.com/packages/vue-router/4.6.3/vue-router-4.6.3.tgz 1672ms (cache miss)
+848 http fetch GET 200 https://cdn.npmmirror.com/packages/%40vue/compiler-sfc/3.5.22/compiler-sfc-3.5.22.tgz 1720ms (cache miss)
+849 http fetch GET 200 https://cdn.npmmirror.com/packages/%40rollup/rollup-win32-x64-msvc/4.52.5/rollup-win32-x64-msvc-4.52.5.tgz 1722ms (cache miss)
+850 http fetch GET 200 https://cdn.npmmirror.com/packages/postcss/8.5.6/postcss-8.5.6.tgz 1905ms (cache miss)
+851 http fetch GET 200 https://cdn.npmmirror.com/packages/rollup/4.52.5/rollup-4.52.5.tgz 1907ms (cache miss)
+852 http fetch GET 200 https://cdn.npmmirror.com/packages/vue/3.5.22/vue-3.5.22.tgz 1910ms (cache miss)
+853 http fetch GET 200 https://cdn.npmmirror.com/packages/vite/5.4.21/vite-5.4.21.tgz 1941ms (cache miss)
+854 http fetch GET 200 https://cdn.npmmirror.com/packages/entities/4.5.0/entities-4.5.0.tgz 2027ms (cache miss)
+855 http fetch GET 200 https://cdn.npmmirror.com/packages/%40esbuild/win32-x64/0.21.5/win32-x64-0.21.5.tgz 2036ms (cache miss)
+856 http fetch GET 200 https://cdn.npmmirror.com/packages/axios/1.13.1/axios-1.13.1.tgz 2156ms (cache miss)
+857 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/types/7.28.5/types-7.28.5.tgz 2527ms (cache miss)
+858 info run esbuild@0.21.5 postinstall node_modules/esbuild node install.js
+859 info run vue-demi@0.14.10 postinstall node_modules/vue-demi node -e "try{require('./scripts/postinstall.js')}catch(e){}"
+860 info run vue-demi@0.14.10 postinstall { code: 0, signal: null }
+861 info run esbuild@0.21.5 postinstall { code: 0, signal: null }
+862 silly ADD node_modules/@jridgewell/sourcemap-codec
+863 silly ADD node_modules/csstype
+864 silly ADD node_modules/@vue/runtime-core
+865 silly ADD node_modules/@vue/reactivity
+866 silly ADD node_modules/magic-string
+867 silly ADD node_modules/@vue/compiler-ssr
+868 silly ADD node_modules/@babel/helper-validator-identifier
+869 silly ADD node_modules/@babel/helper-string-parser
+870 silly ADD node_modules/@babel/types
+871 silly ADD node_modules/estree-walker
+872 silly ADD node_modules/entities
+873 silly ADD node_modules/@babel/parser
+874 silly ADD node_modules/@vue/compiler-core
+875 silly ADD node_modules/@vue/shared
+876 silly ADD node_modules/@vue/server-renderer
+877 silly ADD node_modules/@vue/runtime-dom
+878 silly ADD node_modules/@vue/compiler-sfc
+879 silly ADD node_modules/@vue/compiler-dom
+880 silly ADD node_modules/@types/estree
+881 silly ADD node_modules/@rollup/rollup-win32-x64-msvc
+882 silly ADD node_modules/@rollup/rollup-win32-x64-gnu
+883 silly ADD node_modules/@rollup/rollup-win32-ia32-msvc
+884 silly ADD node_modules/@rollup/rollup-win32-arm64-msvc
+885 silly ADD node_modules/@rollup/rollup-openharmony-arm64
+886 silly ADD node_modules/@rollup/rollup-linux-x64-musl
+887 silly ADD node_modules/@rollup/rollup-linux-x64-gnu
+888 silly ADD node_modules/@rollup/rollup-linux-s390x-gnu
+889 silly ADD node_modules/@rollup/rollup-linux-riscv64-musl
+890 silly ADD node_modules/@rollup/rollup-linux-riscv64-gnu
+891 silly ADD node_modules/@rollup/rollup-linux-ppc64-gnu
+892 silly ADD node_modules/@rollup/rollup-linux-loong64-gnu
+893 silly ADD node_modules/@rollup/rollup-linux-arm64-musl
+894 silly ADD node_modules/@rollup/rollup-linux-arm64-gnu
+895 silly ADD node_modules/@rollup/rollup-linux-arm-musleabihf
+896 silly ADD node_modules/@rollup/rollup-linux-arm-gnueabihf
+897 silly ADD node_modules/@rollup/rollup-freebsd-x64
+898 silly ADD node_modules/@rollup/rollup-freebsd-arm64
+899 silly ADD node_modules/@rollup/rollup-darwin-x64
+900 silly ADD node_modules/@rollup/rollup-darwin-arm64
+901 silly ADD node_modules/@rollup/rollup-android-arm64
+902 silly ADD node_modules/@rollup/rollup-android-arm-eabi
+903 silly ADD node_modules/source-map-js
+904 silly ADD node_modules/picocolors
+905 silly ADD node_modules/nanoid
+906 silly ADD node_modules/@esbuild/win32-x64
+907 silly ADD node_modules/@esbuild/win32-ia32
+908 silly ADD node_modules/@esbuild/win32-arm64
+909 silly ADD node_modules/@esbuild/sunos-x64
+910 silly ADD node_modules/@esbuild/openbsd-x64
+911 silly ADD node_modules/@esbuild/netbsd-x64
+912 silly ADD node_modules/@esbuild/linux-x64
+913 silly ADD node_modules/@esbuild/linux-s390x
+914 silly ADD node_modules/@esbuild/linux-riscv64
+915 silly ADD node_modules/@esbuild/linux-ppc64
+916 silly ADD node_modules/@esbuild/linux-mips64el
+917 silly ADD node_modules/@esbuild/linux-loong64
+918 silly ADD node_modules/@esbuild/linux-ia32
+919 silly ADD node_modules/@esbuild/linux-arm64
+920 silly ADD node_modules/@esbuild/linux-arm
+921 silly ADD node_modules/@esbuild/freebsd-x64
+922 silly ADD node_modules/@esbuild/freebsd-arm64
+923 silly ADD node_modules/@esbuild/darwin-x64
+924 silly ADD node_modules/@esbuild/darwin-arm64
+925 silly ADD node_modules/@esbuild/android-x64
+926 silly ADD node_modules/@esbuild/android-arm64
+927 silly ADD node_modules/@esbuild/android-arm
+928 silly ADD node_modules/@esbuild/aix-ppc64
+929 silly ADD node_modules/rollup
+930 silly ADD node_modules/postcss
+931 silly ADD node_modules/fsevents
+932 silly ADD node_modules/esbuild
+933 silly ADD node_modules/vue-demi
+934 silly ADD node_modules/@vue/devtools-api
+935 silly ADD node_modules/mime-db
+936 silly ADD node_modules/dunder-proto
+937 silly ADD node_modules/math-intrinsics
+938 silly ADD node_modules/has-symbols
+939 silly ADD node_modules/gopd
+940 silly ADD node_modules/get-proto
+941 silly ADD node_modules/function-bind
+942 silly ADD node_modules/es-object-atoms
+943 silly ADD node_modules/es-define-property
+944 silly ADD node_modules/call-bind-apply-helpers
+945 silly ADD node_modules/has-tostringtag
+946 silly ADD node_modules/get-intrinsic
+947 silly ADD node_modules/es-errors
+948 silly ADD node_modules/delayed-stream
+949 silly ADD node_modules/mime-types
+950 silly ADD node_modules/hasown
+951 silly ADD node_modules/es-set-tostringtag
+952 silly ADD node_modules/combined-stream
+953 silly ADD node_modules/asynckit
+954 silly ADD node_modules/proxy-from-env
+955 silly ADD node_modules/form-data
+956 silly ADD node_modules/follow-redirects
+957 silly ADD node_modules/vue-router
+958 silly ADD node_modules/pinia
+959 silly ADD node_modules/axios
+960 silly ADD node_modules/vue
+961 silly ADD node_modules/vite
+962 silly ADD node_modules/@vitejs/plugin-vue
+963 verbose cwd D:\wuhu\yahuhu\frontend
+964 verbose os Windows_NT 10.0.26100
+965 verbose node v24.10.0
+966 verbose npm  v11.6.1
+967 notice
+967 notice New patch version of npm available! 11.6.1 -> 11.6.2
+967 notice Changelog: https://github.com/npm/cli/releases/tag/v11.6.2
+967 notice To update run: npm install -g npm@11.6.2
+967 notice  { force: true, Symbol(proc-log.meta): true }
+968 verbose exit 0
+969 info ok

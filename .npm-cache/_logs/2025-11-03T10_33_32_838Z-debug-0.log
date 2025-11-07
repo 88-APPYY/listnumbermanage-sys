@@ -1,0 +1,203 @@
+0 verbose cli D:\nodejs\node.exe D:\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.6.1
+2 info using node@v24.10.0
+3 silly config load:file:D:\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\wuhu\yahuhu\.npmrc
+5 silly config load:file:C:\Users\ZhuanZ1\.npmrc
+6 silly config load:file:C:\Users\ZhuanZ1\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".\\.npm-cache"
+9 verbose logfile logs-max:10 dir:D:\wuhu\yahuhu\.npm-cache\_logs\2025-11-03T10_33_32_838Z-
+10 verbose logfile D:\wuhu\yahuhu\.npm-cache\_logs\2025-11-03T10_33_32_838Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly reify moves {}
+15 silly audit bulk request {
+15 silly audit   '@mapbox/node-pre-gyp': [ '1.0.11' ],
+15 silly audit   abbrev: [ '1.1.1' ],
+15 silly audit   accepts: [ '1.3.8' ],
+15 silly audit   'agent-base': [ '6.0.2' ],
+15 silly audit   debug: [ '4.4.3', '2.6.9' ],
+15 silly audit   ms: [ '2.1.3', '2.0.0' ],
+15 silly audit   'ansi-regex': [ '5.0.1' ],
+15 silly audit   aproba: [ '2.1.0' ],
+15 silly audit   'are-we-there-yet': [ '2.0.0' ],
+15 silly audit   'array-flatten': [ '1.1.1' ],
+15 silly audit   'aws-ssl-profiles': [ '1.1.2' ],
+15 silly audit   'balanced-match': [ '1.0.2' ],
+15 silly audit   'basic-auth': [ '2.0.1' ],
+15 silly audit   'safe-buffer': [ '5.1.2', '5.2.1' ],
+15 silly audit   bcrypt: [ '5.1.1' ],
+15 silly audit   'body-parser': [ '1.20.3' ],
+15 silly audit   'brace-expansion': [ '1.1.12' ],
+15 silly audit   'buffer-equal-constant-time': [ '1.0.1' ],
+15 silly audit   bytes: [ '3.1.2' ],
+15 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+15 silly audit   'call-bound': [ '1.0.4' ],
+15 silly audit   chownr: [ '2.0.0' ],
+15 silly audit   'color-support': [ '1.1.3' ],
+15 silly audit   'concat-map': [ '0.0.1' ],
+15 silly audit   'console-control-strings': [ '1.1.0' ],
+15 silly audit   'content-disposition': [ '0.5.4' ],
+15 silly audit   'content-type': [ '1.0.5' ],
+15 silly audit   cookie: [ '0.7.1' ],
+15 silly audit   'cookie-signature': [ '1.0.6' ],
+15 silly audit   cors: [ '2.8.5' ],
+15 silly audit   delegates: [ '1.0.0' ],
+15 silly audit   denque: [ '2.1.0' ],
+15 silly audit   depd: [ '2.0.0' ],
+15 silly audit   destroy: [ '1.2.0' ],
+15 silly audit   'detect-libc': [ '2.1.2' ],
+15 silly audit   dotenv: [ '16.6.1' ],
+15 silly audit   'dunder-proto': [ '1.0.1' ],
+15 silly audit   'ecdsa-sig-formatter': [ '1.0.11' ],
+15 silly audit   'ee-first': [ '1.1.1' ],
+15 silly audit   'emoji-regex': [ '8.0.0' ],
+15 silly audit   encodeurl: [ '2.0.0', '1.0.2' ],
+15 silly audit   'es-define-property': [ '1.0.1' ],
+15 silly audit   'es-errors': [ '1.3.0' ],
+15 silly audit   'es-object-atoms': [ '1.1.1' ],
+15 silly audit   'escape-html': [ '1.0.3' ],
+15 silly audit   etag: [ '1.8.1' ],
+15 silly audit   express: [ '4.21.2' ],
+15 silly audit   finalhandler: [ '1.3.1' ],
+15 silly audit   forwarded: [ '0.2.0' ],
+15 silly audit   fresh: [ '0.5.2' ],
+15 silly audit   'fs-minipass': [ '2.1.0' ],
+15 silly audit   minipass: [ '3.3.6', '5.0.0' ],
+15 silly audit   'fs.realpath': [ '1.0.0' ],
+15 silly audit   'function-bind': [ '1.1.2' ],
+15 silly audit   gauge: [ '3.0.2' ],
+15 silly audit   'generate-function': [ '2.3.1' ],
+15 silly audit   'get-intrinsic': [ '1.3.0' ],
+15 silly audit   'get-proto': [ '1.0.1' ],
+15 silly audit   glob: [ '7.2.3' ],
+15 silly audit   gopd: [ '1.2.0' ],
+15 silly audit   'has-symbols': [ '1.1.0' ],
+15 silly audit   'has-unicode': [ '2.0.1' ],
+15 silly audit   hasown: [ '2.0.2' ],
+15 silly audit   'http-errors': [ '2.0.0' ],
+15 silly audit   'https-proxy-agent': [ '5.0.1' ],
+15 silly audit   'iconv-lite': [ '0.4.24', '0.7.0' ],
+15 silly audit   inflight: [ '1.0.6' ],
+15 silly audit   inherits: [ '2.0.4' ],
+15 silly audit   'ipaddr.js': [ '1.9.1' ],
+15 silly audit   'is-fullwidth-code-point': [ '3.0.0' ],
+15 silly audit   'is-property': [ '1.0.2' ],
+15 silly audit   jsonwebtoken: [ '9.0.2' ],
+15 silly audit   jwa: [ '1.4.2' ],
+15 silly audit   jws: [ '3.2.2' ],
+15 silly audit   'lodash.includes': [ '4.3.0' ],
+15 silly audit   'lodash.isboolean': [ '3.0.3' ],
+15 silly audit   'lodash.isinteger': [ '4.0.4' ],
+15 silly audit   'lodash.isnumber': [ '3.0.3' ],
+15 silly audit   'lodash.isplainobject': [ '4.0.6' ],
+15 silly audit   'lodash.isstring': [ '4.0.1' ],
+15 silly audit   'lodash.once': [ '4.1.1' ],
+15 silly audit   long: [ '5.3.2' ],
+15 silly audit   'lru-cache': [ '7.18.3' ],
+15 silly audit   'lru.min': [ '1.1.2' ],
+15 silly audit   'make-dir': [ '3.1.0' ],
+15 silly audit   semver: [ '6.3.1', '7.7.3' ],
+15 silly audit   'math-intrinsics': [ '1.1.0' ],
+15 silly audit   'media-typer': [ '0.3.0' ],
+15 silly audit   'merge-descriptors': [ '1.0.3' ],
+15 silly audit   methods: [ '1.1.2' ],
+15 silly audit   mime: [ '1.6.0' ],
+15 silly audit   'mime-db': [ '1.52.0' ],
+15 silly audit   'mime-types': [ '2.1.35' ],
+15 silly audit   minimatch: [ '3.1.2' ],
+15 silly audit   minizlib: [ '2.1.2' ],
+15 silly audit   mkdirp: [ '1.0.4' ],
+15 silly audit   morgan: [ '1.10.1' ],
+15 silly audit   'on-finished': [ '2.3.0', '2.4.1' ],
+15 silly audit   mysql2: [ '3.15.3' ],
+15 silly audit   'named-placeholders': [ '1.1.3' ],
+15 silly audit   negotiator: [ '0.6.3' ],
+15 silly audit   'node-addon-api': [ '5.1.0' ],
+15 silly audit   'node-fetch': [ '2.7.0' ],
+15 silly audit   nopt: [ '5.0.0' ],
+15 silly audit   npmlog: [ '5.0.1' ],
+15 silly audit   'object-assign': [ '4.1.1' ],
+15 silly audit   'object-inspect': [ '1.13.4' ],
+15 silly audit   'on-headers': [ '1.1.0' ],
+15 silly audit   once: [ '1.4.0' ],
+15 silly audit   parseurl: [ '1.3.3' ],
+15 silly audit   'path-is-absolute': [ '1.0.1' ],
+15 silly audit   'path-to-regexp': [ '0.1.12' ],
+15 silly audit   'proxy-addr': [ '2.0.7' ],
+15 silly audit   qs: [ '6.13.0' ],
+15 silly audit   'range-parser': [ '1.2.1' ],
+15 silly audit   'raw-body': [ '2.5.2' ],
+15 silly audit   'readable-stream': [ '3.6.2' ],
+15 silly audit   rimraf: [ '3.0.2' ],
+15 silly audit   'safer-buffer': [ '2.1.2' ],
+15 silly audit   send: [ '0.19.0' ],
+15 silly audit   'seq-queue': [ '0.0.5' ],
+15 silly audit   'serve-static': [ '1.16.2' ],
+15 silly audit   'set-blocking': [ '2.0.0' ],
+15 silly audit   setprototypeof: [ '1.2.0' ],
+15 silly audit   'side-channel': [ '1.1.0' ],
+15 silly audit   'side-channel-list': [ '1.0.0' ],
+15 silly audit   'side-channel-map': [ '1.0.1' ],
+15 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+15 silly audit   'signal-exit': [ '3.0.7' ],
+15 silly audit   sqlstring: [ '2.3.3' ],
+15 silly audit   statuses: [ '2.0.1' ],
+15 silly audit   string_decoder: [ '1.3.0' ],
+15 silly audit   'string-width': [ '4.2.3' ],
+15 silly audit   'strip-ansi': [ '6.0.1' ],
+15 silly audit   tar: [ '6.2.1' ],
+15 silly audit   toidentifier: [ '1.0.1' ],
+15 silly audit   tr46: [ '0.0.3' ],
+15 silly audit   'type-is': [ '1.6.18' ],
+15 silly audit   unpipe: [ '1.0.0' ],
+15 silly audit   'util-deprecate': [ '1.0.2' ],
+15 silly audit   'utils-merge': [ '1.0.1' ],
+15 silly audit   vary: [ '1.1.2' ],
+15 silly audit   'webidl-conversions': [ '3.0.1' ],
+15 silly audit   'whatwg-url': [ '5.0.0' ],
+15 silly audit   'wide-align': [ '1.1.5' ],
+15 silly audit   wrappy: [ '1.0.2' ],
+15 silly audit   yallist: [ '4.0.0' ]
+15 silly audit }
+16 http fetch POST 404 https://registry.npmmirror.com/-/npm/v1/security/advisories/bulk 281ms
+17 verbose audit error HttpErrorGeneral: 404 Not Found - POST https://registry.npmmirror.com/-/npm/v1/security/advisories/bulk - [NOT_IMPLEMENTED] /-/npm/v1/security/* not implemented yet
+17 verbose audit error     at D:\nodejs\node_modules\npm\node_modules\npm-registry-fetch\lib\check-response.js:103:15
+17 verbose audit error     at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+17 verbose audit error     at async #getReport (D:\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:275:19)
+17 verbose audit error     at async AuditReport.run (D:\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:100:19)
+17 verbose audit error     at async Arborist.reify (D:\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\reify.js:270:24)
+17 verbose audit error     at async Install.exec (D:\nodejs\node_modules\npm\lib\commands\install.js:150:5)
+17 verbose audit error     at async Npm.exec (D:\nodejs\node_modules\npm\lib\npm.js:208:9)
+17 verbose audit error     at async module.exports (D:\nodejs\node_modules\npm\lib\cli\entry.js:67:5) {
+17 verbose audit error   headers: [Object: null prototype] {
+17 verbose audit error     server: [ 'Tengine' ],
+17 verbose audit error     date: [ 'Mon, 03 Nov 2025 10:33:34 GMT' ],
+17 verbose audit error     'content-type': [ 'application/json' ],
+17 verbose audit error     'transfer-encoding': [ 'chunked' ],
+17 verbose audit error     connection: [ 'keep-alive' ],
+17 verbose audit error     'strict-transport-security': [ 'max-age=5184000' ],
+17 verbose audit error     via: [ 'kunlun9.cn1077[,404666]' ],
+17 verbose audit error     'timing-allow-origin': [ '*' ],
+17 verbose audit error     eagleid: [ '7105b7ad17621660147447680e' ],
+17 verbose audit error     'x-fetch-attempts': [ '1' ]
+17 verbose audit error   },
+17 verbose audit error   statusCode: 404,
+17 verbose audit error   code: 'E404',
+17 verbose audit error   method: 'POST',
+17 verbose audit error   uri: 'https://registry.npmmirror.com/-/npm/v1/security/advisories/bulk',
+17 verbose audit error   body: {
+17 verbose audit error     error: '[NOT_IMPLEMENTED] /-/npm/v1/security/* not implemented yet'
+17 verbose audit error   },
+17 verbose audit error   pkgid: undefined
+17 verbose audit error }
+18 silly audit error [object Object]
+19 silly audit report null
+20 verbose cwd D:\wuhu\yahuhu
+21 verbose os Windows_NT 10.0.26100
+22 verbose node v24.10.0
+23 verbose npm  v11.6.1
+24 verbose exit 0
+25 info ok
