@@ -33,7 +33,7 @@ router.post('/login', async (req, res) => {
       return res.status(401).json(createError('AUTH_FAILED', '用户名或密码错误'));
     }
 
-    const token = jwt.sign({ id: admin.id, username: admin.username }, JWT_SECRET, {
+    const token = jwt.sign({ id: admin.id, username: admin.username, role: admin.role }, JWT_SECRET, {
       expiresIn: JWT_EXPIRES_IN
     });
 

@@ -10,6 +10,7 @@ const { getPool } = require('./modules/db');
 
 const authRoutes = require('./routes/auth');
 const serialRoutes = require('./routes/serial');
+const activationRoutes = require('./routes/activation');
 
 const app = express();
 
@@ -30,6 +31,7 @@ app.get('/health', async (req, res) => {
 
 app.use('/api/auth', authRoutes);
 app.use('/api/serial', serialRoutes);
+app.use('/api/activation', activationRoutes);
 
 app.use((req, res) => {
   res.status(404).json(createError('NOT_FOUND', '接口不存在'));
